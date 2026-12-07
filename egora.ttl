@@ -1,0 +1,865 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix egora: <https://w3id.org/quantified-education/egora#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+egora:aligns_to a owl:ObjectProperty ;
+    rdfs:label "aligns to"@en ;
+    rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
+    skos:definition "Records the teacher’s alignment with a SKOS match type."@en ;
+    skos:scopeNote "Does not establish that the whole framework item is covered."@en ;
+    schema:domainIncludes egora:outcome ;
+    schema:rangeIncludes egora:framework_item .
+
+egora:annotation a owl:Class ;
+    rdfs:label "Annotation"@en ;
+    rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
+    skos:definition "An advisory note about a passage or item, read across existing stores."@en .
+
+egora:concept a owl:Class ;
+    rdfs:label "Concept"@en ;
+    rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
+    skos:definition "Subject matter a resource is about."@en .
+
+egora:course a owl:Class ;
+    rdfs:label "Course"@en ;
+    rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
+    skos:definition "The ownership boundary and query scope for a teacher's curriculum."@en .
+
+egora:decision a owl:Class ;
+    rdfs:label "Decision"@en ;
+    rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
+    skos:definition "A teacher's decision about an exact revision, or a release when course releases are supported."@en .
+
+egora:links_to a owl:ObjectProperty ;
+    rdfs:label "links to"@en ;
+    rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
+    skos:definition "Records a hyperlink or mention."@en ;
+    skos:scopeNote "Does not establish a teaching relationship."@en .
+
+egora:practises a owl:ObjectProperty ;
+    rdfs:label "practises"@en ;
+    rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
+    skos:definition "Intends to rehearse an outcome or criterion."@en ;
+    skos:scopeNote "Does not establish that learning occurred."@en ;
+    schema:domainIncludes egora:activity ;
+    schema:rangeIncludes egora:outcome,
+        egora:success_criterion .
+
+egora:requires a owl:ObjectProperty ;
+    rdfs:label "requires"@en ;
+    rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
+    skos:definition "A prerequisite that the activity and all its variants must keep."@en ;
+    skos:scopeNote "Does not establish that a learner has met the prerequisite."@en ;
+    schema:domainIncludes egora:activity ;
+    schema:rangeIncludes egora:outcome,
+        egora:success_criterion .
+
+egora:source a owl:Class ;
+    rdfs:label "Source"@en ;
+    rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
+    skos:definition "Cited material or a research note, optionally pinned to a revision."@en .
+
+egora:targets a owl:ObjectProperty ;
+    rdfs:label "targets"@en ;
+    rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
+    skos:definition "The module takes responsibility for this outcome or criterion."@en ;
+    skos:scopeNote "Does not establish that an activity covers it."@en ;
+    schema:domainIncludes egora:module ;
+    schema:rangeIncludes egora:outcome,
+        egora:success_criterion .
+
+egora:uses a owl:ObjectProperty ;
+    rdfs:label "uses"@en ;
+    rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
+    skos:definition "Uses material that can be shared, optionally in a role for an outcome or criterion."@en ;
+    skos:scopeNote "Does not establish suitability of the material or coverage."@en ;
+    schema:domainIncludes egora:activity,
+        egora:resource ;
+    schema:rangeIncludes egora:resource .
+
+egora:variant_of a owl:ObjectProperty ;
+    rdfs:label "variant of"@en ;
+    rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
+    skos:definition "Proposes a different way of reaching the same coverage."@en ;
+    skos:scopeNote "Does not establish that coverage, gates and conditions are preserved."@en ;
+    schema:domainIncludes egora:activity ;
+    schema:rangeIncludes egora:activity .
+
+<https://w3id.org/quantified-education/egora/framework_item_type> a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
+    skos:definition "Preserve the type as published by the issuer."@en ;
+    skos:prefLabel "Framework item type"@en ;
+    skos:scopeNote "Based on CASE CFItemType"@en .
+
+<https://w3id.org/quantified-education/egora/topic> a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
+    skos:definition "Open subject-matter keywords."@en ;
+    skos:prefLabel "Topic tags"@en .
+
+egora:framework_item a owl:Class ;
+    rdfs:label "Framework item"@en ;
+    rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
+    skos:definition "An official requirement in its issuer's framework, identified with its version and exact wording."@en .
+
+egora:module a owl:Class ;
+    rdfs:label "Module"@en ;
+    rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
+    skos:definition "An ordered container of teaching with its own targets. A unit is a module containing modules."@en .
+
+<https://w3id.org/quantified-education/egora/access_mode#auditory> a skos:Concept ;
+    skos:definition "Information conveyed by sound."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/access_mode> ;
+    skos:notation "auditory" ;
+    skos:prefLabel "Auditory"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/access_mode> .
+
+<https://w3id.org/quantified-education/egora/access_mode#tactile> a skos:Concept ;
+    skos:definition "Information conveyed by touch."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/access_mode> ;
+    skos:notation "tactile" ;
+    skos:prefLabel "Tactile"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/access_mode> .
+
+<https://w3id.org/quantified-education/egora/access_mode#textual> a skos:Concept ;
+    skos:definition "Information conveyed by text."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/access_mode> ;
+    skos:notation "textual" ;
+    skos:prefLabel "Textual"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/access_mode> .
+
+<https://w3id.org/quantified-education/egora/access_mode#visual> a skos:Concept ;
+    skos:definition "Information conveyed visually."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/access_mode> ;
+    skos:notation "visual" ;
+    skos:prefLabel "Visual"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/access_mode> .
+
+<https://w3id.org/quantified-education/egora/action#compare-evidence> a skos:Concept ;
+    skos:definition "Compare evidence across sources."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/action> ;
+    skos:notation "compare-evidence" ;
+    skos:prefLabel "Compare evidence"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/action> .
+
+<https://w3id.org/quantified-education/egora/action#create> a skos:Concept ;
+    skos:definition "Make an original product."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/action> ;
+    skos:notation "create" ;
+    skos:prefLabel "Create"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/action> .
+
+<https://w3id.org/quantified-education/egora/action#critical-thinking> a skos:Concept ;
+    skos:definition "Examine evidence and reasoning."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/action> ;
+    skos:notation "critical-thinking" ;
+    skos:prefLabel "Critical thinking"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/action> .
+
+<https://w3id.org/quantified-education/egora/action#explain> a skos:Concept ;
+    skos:definition "Give an explanation."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/action> ;
+    skos:notation "explain" ;
+    skos:prefLabel "Explain"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/action> .
+
+<https://w3id.org/quantified-education/egora/action#problem-solving> a skos:Concept ;
+    skos:definition "Develop a solution to a problem."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/action> ;
+    skos:notation "problem-solving" ;
+    skos:prefLabel "Problem solving"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/action> .
+
+<https://w3id.org/quantified-education/egora/action#reflect> a skos:Concept ;
+    skos:definition "Consider learning and experience."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/action> ;
+    skos:notation "reflect" ;
+    skos:prefLabel "Reflect"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/action> .
+
+<https://w3id.org/quantified-education/egora/adjustment#adaptation> a skos:Concept ;
+    skos:definition "Changes access or method while retaining the outcome."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/adjustment> ;
+    skos:notation "adaptation" ;
+    skos:prefLabel "Adaptation"@en ;
+    skos:scopeNote "Corresponds to US accommodation"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/adjustment> .
+
+<https://w3id.org/quantified-education/egora/adjustment#modification> a skos:Concept ;
+    skos:definition "Changes the outcome and requires a teacher decision referencing the external IEP decision."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/adjustment> ;
+    skos:notation "modification" ;
+    skos:prefLabel "Modification"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/adjustment> .
+
+<https://w3id.org/quantified-education/egora/approach#cooperative-learning> a skos:Concept ;
+    skos:definition "Learn through structured group work."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/approach> ;
+    skos:notation "cooperative-learning" ;
+    skos:prefLabel "Cooperative learning"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/approach> .
+
+<https://w3id.org/quantified-education/egora/approach#critique> a skos:Concept ;
+    skos:definition "Examine and respond to work."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/approach> ;
+    skos:notation "critique" ;
+    skos:prefLabel "Critique"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/approach> .
+
+<https://w3id.org/quantified-education/egora/approach#direct-instruction> a skos:Concept ;
+    skos:definition "Explicitly teach a concept or procedure."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/approach> ;
+    skos:notation "direct-instruction" ;
+    skos:prefLabel "Direct instruction"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/approach> .
+
+<https://w3id.org/quantified-education/egora/approach#discussion> a skos:Concept ;
+    skos:definition "Explore ideas through discussion."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/approach> ;
+    skos:notation "discussion" ;
+    skos:prefLabel "Discussion"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/approach> .
+
+<https://w3id.org/quantified-education/egora/approach#inquiry> a skos:Concept ;
+    skos:definition "Investigate a question."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/approach> ;
+    skos:notation "inquiry" ;
+    skos:prefLabel "Inquiry"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/approach> .
+
+<https://w3id.org/quantified-education/egora/approach#project-based> a skos:Concept ;
+    skos:definition "Organize learning around a project."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/approach> ;
+    skos:notation "project-based" ;
+    skos:prefLabel "Project based"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/approach> .
+
+<https://w3id.org/quantified-education/egora/approach#retrieval-practice> a skos:Concept ;
+    skos:definition "Practise recalling prior learning."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/approach> ;
+    skos:notation "retrieval-practice" ;
+    skos:prefLabel "Retrieval practice"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/approach> .
+
+<https://w3id.org/quantified-education/egora/approach#worked-examples> a skos:Concept ;
+    skos:definition "Study a worked solution or process."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/approach> ;
+    skos:notation "worked-examples" ;
+    skos:prefLabel "Worked examples"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/approach> .
+
+<https://w3id.org/quantified-education/egora/area#assessment> a skos:Concept ;
+    skos:definition "Rubrics, marking and feedback."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/area> ;
+    skos:notation "area:assessment" ;
+    skos:prefLabel "Assessment and feedback"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/area> .
+
+<https://w3id.org/quantified-education/egora/area#challenge> a skos:Concept ;
+    skos:definition "Challenge and cognitive demands."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/area> ;
+    skos:notation "area:challenge" ;
+    skos:prefLabel "Challenge and thinking"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/area> .
+
+<https://w3id.org/quantified-education/egora/area#communication> a skos:Concept ;
+    skos:definition "Communication with learners."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/area> ;
+    skos:notation "area:communication" ;
+    skos:prefLabel "Communication and tone"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/area> .
+
+<https://w3id.org/quantified-education/egora/area#curriculum> a skos:Concept ;
+    skos:definition "Fit with the intended curriculum."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/area> ;
+    skos:notation "area:curriculum" ;
+    skos:prefLabel "Curriculum fit"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/area> .
+
+<https://w3id.org/quantified-education/egora/area#engagement> a skos:Concept ;
+    skos:definition "Learner engagement."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/area> ;
+    skos:notation "area:engagement" ;
+    skos:prefLabel "Engagement"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/area> .
+
+<https://w3id.org/quantified-education/egora/area#indigenous> a skos:Concept ;
+    skos:definition "Teacher-declared design decisions about Indigenous knowledge and perspectives."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/area> ;
+    skos:notation "area:indigenous" ;
+    skos:prefLabel "Indigenous knowledge and perspectives"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/area> .
+
+<https://w3id.org/quantified-education/egora/area#language> a skos:Concept ;
+    skos:definition "Language demands and reading level."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/area> ;
+    skos:notation "area:language" ;
+    skos:prefLabel "Language and reading level"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/area> .
+
+<https://w3id.org/quantified-education/egora/area#media> a skos:Concept ;
+    skos:definition "Choice of media and format."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/area> ;
+    skos:notation "area:media" ;
+    skos:prefLabel "Media and format"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/area> .
+
+<https://w3id.org/quantified-education/egora/area#pacing> a skos:Concept ;
+    skos:definition "Timing, workload and pacing."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/area> ;
+    skos:notation "area:pacing" ;
+    skos:prefLabel "Pacing and workload"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/area> .
+
+<https://w3id.org/quantified-education/egora/area#safety> a skos:Concept ;
+    skos:definition "Safety and sensitivity in learning."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/area> ;
+    skos:notation "area:safety" ;
+    skos:prefLabel "Safety and sensitivity"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/area> .
+
+<https://w3id.org/quantified-education/egora/area#sources> a skos:Concept ;
+    skos:definition "Use and accuracy of sources."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/area> ;
+    skos:notation "area:sources" ;
+    skos:prefLabel "Sources and accuracy"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/area> .
+
+<https://w3id.org/quantified-education/egora/area#structure> a skos:Concept ;
+    skos:definition "How learning is organized."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/area> ;
+    skos:notation "area:structure" ;
+    skos:prefLabel "Learning structure"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/area> .
+
+<https://w3id.org/quantified-education/egora/area#supports> a skos:Concept ;
+    skos:definition "Supports and alternative pathways."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/area> ;
+    skos:notation "area:supports" ;
+    skos:prefLabel "Supports and pathways"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/area> .
+
+<https://w3id.org/quantified-education/egora/area#tools> a skos:Concept ;
+    skos:definition "Tools and technology in instruction."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/area> ;
+    skos:notation "area:tools" ;
+    skos:prefLabel "Tools and technology"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/area> .
+
+<https://w3id.org/quantified-education/egora/assessment_purpose#diagnostic> a skos:Concept ;
+    skos:definition "Identify a starting point for instruction."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/assessment_purpose> ;
+    skos:notation "diagnostic" ;
+    skos:prefLabel "Diagnostic"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/assessment_purpose> .
+
+<https://w3id.org/quantified-education/egora/assessment_purpose#formative> a skos:Concept ;
+    skos:definition "Inform feedback and next steps during learning."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/assessment_purpose> ;
+    skos:notation "formative" ;
+    skos:prefLabel "Formative"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/assessment_purpose> .
+
+<https://w3id.org/quantified-education/egora/assessment_purpose#summative> a skos:Concept ;
+    skos:definition "Summarize learning at the end of instruction."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/assessment_purpose> ;
+    skos:notation "summative" ;
+    skos:prefLabel "Summative"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/assessment_purpose> .
+
+<https://w3id.org/quantified-education/egora/audience#both> a skos:Concept ;
+    skos:definition "For teachers and learners."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/audience> ;
+    skos:notation "both" ;
+    skos:prefLabel "Both"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/audience> .
+
+<https://w3id.org/quantified-education/egora/audience#student> a skos:Concept ;
+    skos:definition "For learners."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/audience> ;
+    skos:notation "student" ;
+    skos:prefLabel "Student"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/audience> .
+
+<https://w3id.org/quantified-education/egora/audience#teacher> a skos:Concept ;
+    skos:definition "For teachers."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/audience> ;
+    skos:notation "teacher" ;
+    skos:prefLabel "Teacher"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/audience> .
+
+<https://w3id.org/quantified-education/egora/depth#extended_abstract> a skos:Concept ;
+    skos:definition "Transfer the principles to a new case."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/depth> ;
+    skos:notation "extended_abstract" ;
+    skos:prefLabel "Extended abstract"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/depth> .
+
+<https://w3id.org/quantified-education/egora/depth#multistructural> a skos:Concept ;
+    skos:definition "Use several ideas or skills separately."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/depth> ;
+    skos:notation "multistructural" ;
+    skos:prefLabel "Multistructural"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/depth> .
+
+<https://w3id.org/quantified-education/egora/depth#relational> a skos:Concept ;
+    skos:definition "Connect the parts into a whole."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/depth> ;
+    skos:notation "relational" ;
+    skos:prefLabel "Relational"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/depth> .
+
+<https://w3id.org/quantified-education/egora/depth#unistructural> a skos:Concept ;
+    skos:definition "Use one relevant idea or skill."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/depth> ;
+    skos:notation "unistructural" ;
+    skos:prefLabel "Unistructural"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/depth> .
+
+<https://w3id.org/quantified-education/egora/dimension#apply> a skos:Concept ;
+    skos:definition "Use a procedure, technique, tool, movement or strategy."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/dimension> ;
+    skos:notation "apply" ;
+    skos:prefLabel "Apply"@en ;
+    skos:scopeNote "Corresponds to B.C. Curricular Competencies"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/dimension> .
+
+<https://w3id.org/quantified-education/egora/dimension#experience> a skos:Concept ;
+    skos:definition "Take part in a first-hand encounter."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/dimension> ;
+    skos:notation "experience" ;
+    skos:prefLabel "Experience"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/dimension> .
+
+<https://w3id.org/quantified-education/egora/dimension#know> a skos:Concept ;
+    skos:definition "Recall facts, terminology, notation or stated rules."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/dimension> ;
+    skos:notation "know" ;
+    skos:prefLabel "Know"@en ;
+    skos:scopeNote "Corresponds to B.C. Content"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/dimension> .
+
+<https://w3id.org/quantified-education/egora/dimension#understand> a skos:Concept ;
+    skos:definition "Explain relations and the forces or laws behind them."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/dimension> ;
+    skos:notation "understand" ;
+    skos:prefLabel "Understand"@en ;
+    skos:scopeNote "Corresponds to B.C. Big Ideas"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/dimension> .
+
+<https://w3id.org/quantified-education/egora/module_policy#choosable> a skos:Concept ;
+    skos:definition "Choose from released pathways."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/module_policy> ;
+    skos:notation "choosable" ;
+    skos:prefLabel "Choosable"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/module_policy> .
+
+<https://w3id.org/quantified-education/egora/module_policy#fixed> a skos:Concept ;
+    skos:definition "Use the teacher’s pathway."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/module_policy> ;
+    skos:notation "fixed" ;
+    skos:prefLabel "Fixed"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/module_policy> .
+
+<https://w3id.org/quantified-education/egora/module_policy#open> a skos:Concept ;
+    skos:definition "Propose a pathway against the released core."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/module_policy> ;
+    skos:notation "open" ;
+    skos:prefLabel "Open"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/module_policy> .
+
+<https://w3id.org/quantified-education/egora/proficiency_scale#bc_k9> a skos:Concept ;
+    skos:definition "Offered for B.C. K–9 courses."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/proficiency_scale> ;
+    skos:notation "bc_k9" ;
+    skos:prefLabel "B.C. K–9 proficiency scale"@en ;
+    skos:scopeNote "Corresponds to B.C. K-12 Student Reporting Policy"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/proficiency_scale> .
+
+<https://w3id.org/quantified-education/egora/resource_kind#answer_key> a skos:Concept ;
+    skos:definition "Answers or scoring guidance for the teacher."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/resource_kind> ;
+    skos:notation "answer_key" ;
+    skos:prefLabel "Answer key"@en ;
+    skos:scopeNote "Corresponds to LRMI Supporting Document"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/resource_kind> .
+
+<https://w3id.org/quantified-education/egora/resource_kind#assessment> a skos:Concept ;
+    skos:definition "A task designed to elicit evidence."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/resource_kind> ;
+    skos:notation "assessment" ;
+    skos:prefLabel "Assessment"@en ;
+    skos:scopeNote "Corresponds to LRMI Assessment"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/resource_kind> .
+
+<https://w3id.org/quantified-education/egora/resource_kind#dataset> a skos:Concept ;
+    skos:definition "Data for investigation or analysis."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/resource_kind> ;
+    skos:notation "dataset" ;
+    skos:prefLabel "Dataset"@en ;
+    skos:scopeNote "Corresponds to LRMI Supporting Document"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/resource_kind> .
+
+<https://w3id.org/quantified-education/egora/resource_kind#handout> a skos:Concept ;
+    skos:definition "Material distributed to learners."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/resource_kind> ;
+    skos:notation "handout" ;
+    skos:prefLabel "Handout"@en ;
+    skos:scopeNote "Corresponds to LRMI Activity Plan"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/resource_kind> .
+
+<https://w3id.org/quantified-education/egora/resource_kind#lesson_plan> a skos:Concept ;
+    skos:definition "A plan for a teaching session."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/resource_kind> ;
+    skos:notation "lesson_plan" ;
+    skos:prefLabel "Lesson plan"@en ;
+    skos:scopeNote "Corresponds to LRMI Lesson Plan"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/resource_kind> .
+
+<https://w3id.org/quantified-education/egora/resource_kind#media> a skos:Concept ;
+    skos:definition "Audio, video or other media."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/resource_kind> ;
+    skos:notation "media" ;
+    skos:prefLabel "Media"@en ;
+    skos:scopeNote "Corresponds to LRMI Supporting Document"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/resource_kind> .
+
+<https://w3id.org/quantified-education/egora/resource_kind#package> a skos:Concept ;
+    skos:definition "A collection prepared for delivery."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/resource_kind> ;
+    skos:notation "package" ;
+    skos:prefLabel "Package"@en ;
+    skos:scopeNote "Corresponds to LRMI Supporting Document"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/resource_kind> .
+
+<https://w3id.org/quantified-education/egora/resource_kind#reading> a skos:Concept ;
+    skos:definition "A text to read."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/resource_kind> ;
+    skos:notation "reading" ;
+    skos:prefLabel "Reading"@en ;
+    skos:scopeNote "Corresponds to LRMI Supporting Document"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/resource_kind> .
+
+<https://w3id.org/quantified-education/egora/resource_kind#rubric> a skos:Concept ;
+    skos:definition "Criteria and descriptions used to judge work."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/resource_kind> ;
+    skos:notation "rubric" ;
+    skos:prefLabel "Rubric"@en ;
+    skos:scopeNote "Corresponds to LRMI Supporting Document"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/resource_kind> .
+
+<https://w3id.org/quantified-education/egora/resource_kind#slides> a skos:Concept ;
+    skos:definition "A presentation deck."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/resource_kind> ;
+    skos:notation "slides" ;
+    skos:prefLabel "Slides"@en ;
+    skos:scopeNote "Corresponds to LRMI Supporting Document"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/resource_kind> .
+
+<https://w3id.org/quantified-education/egora/resource_kind#task_brief> a skos:Concept ;
+    skos:definition "Instructions for the assigned task."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/resource_kind> ;
+    skos:notation "task_brief" ;
+    skos:prefLabel "Task brief"@en ;
+    skos:scopeNote "Corresponds to LRMI Activity Plan"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/resource_kind> .
+
+<https://w3id.org/quantified-education/egora/resource_kind#unit_plan> a skos:Concept ;
+    skos:definition "A plan for a unit of teaching."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/resource_kind> ;
+    skos:notation "unit_plan" ;
+    skos:prefLabel "Unit plan"@en ;
+    skos:scopeNote "Corresponds to LRMI Unit Plan"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/resource_kind> .
+
+<https://w3id.org/quantified-education/egora/resource_kind#worksheet> a skos:Concept ;
+    skos:definition "A sheet for completing structured work."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/resource_kind> ;
+    skos:notation "worksheet" ;
+    skos:prefLabel "Worksheet"@en ;
+    skos:scopeNote "Corresponds to LRMI Activity Plan"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/resource_kind> .
+
+<https://w3id.org/quantified-education/egora/resource_role#background> a skos:Concept ;
+    skos:definition "Supplies the context for the task."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/resource_role> ;
+    skos:notation "background" ;
+    skos:prefLabel "Background"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/resource_role> .
+
+<https://w3id.org/quantified-education/egora/resource_role#example> a skos:Concept ;
+    skos:definition "Shows work at some level, including a non-example."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/resource_role> ;
+    skos:notation "example" ;
+    skos:prefLabel "Example"@en ;
+    skos:scopeNote "Corresponds to CASE exemplar"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/resource_role> .
+
+<https://w3id.org/quantified-education/egora/resource_role#extension> a skos:Concept ;
+    skos:definition "Offers optional work that goes further."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/resource_role> ;
+    skos:notation "extension" ;
+    skos:prefLabel "Extension"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/resource_role> .
+
+<https://w3id.org/quantified-education/egora/resource_role#instruction> a skos:Concept ;
+    skos:definition "Teaches how or why."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/resource_role> ;
+    skos:notation "instruction" ;
+    skos:prefLabel "Instruction"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/resource_role> .
+
+<https://w3id.org/quantified-education/egora/resource_role#required> a skos:Concept ;
+    skos:definition "The task needs this material to be completed."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/resource_role> ;
+    skos:notation "required" ;
+    skos:prefLabel "Required"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/resource_role> .
+
+<https://w3id.org/quantified-education/egora/resource_role#scaffold> a skos:Concept ;
+    skos:definition "Temporary support intended to be removed as ability grows."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/resource_role> ;
+    skos:notation "scaffold" ;
+    skos:prefLabel "Scaffold"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/resource_role> .
+
+<https://w3id.org/quantified-education/egora/shown_by#conversation> a skos:Concept ;
+    skos:definition "Discuss the learning with the learner."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/shown_by> ;
+    skos:notation "conversation" ;
+    skos:prefLabel "Conversation"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/shown_by> .
+
+<https://w3id.org/quantified-education/egora/shown_by#observation> a skos:Concept ;
+    skos:definition "Observe a performance."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/shown_by> ;
+    skos:notation "observation" ;
+    skos:prefLabel "Observation"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/shown_by> .
+
+<https://w3id.org/quantified-education/egora/shown_by#product> a skos:Concept ;
+    skos:definition "Examine a piece of work."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/shown_by> ;
+    skos:notation "product" ;
+    skos:prefLabel "Product"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/shown_by> .
+
+<https://w3id.org/quantified-education/egora/tag_facet#action> a skos:Concept ;
+    skos:definition "What learners do or think."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/tag_facet> ;
+    skos:notation "action" ;
+    skos:prefLabel "Action"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/tag_facet> .
+
+<https://w3id.org/quantified-education/egora/tag_facet#approach> a skos:Concept ;
+    skos:definition "The teaching approach used."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/tag_facet> ;
+    skos:notation "approach" ;
+    skos:prefLabel "Approach"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/tag_facet> .
+
+<https://w3id.org/quantified-education/egora/tag_facet#area> a skos:Concept ;
+    skos:definition "The part of teaching work addressed."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/tag_facet> ;
+    skos:notation "area" ;
+    skos:prefLabel "Area"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/tag_facet> .
+
+<https://w3id.org/quantified-education/egora/tag_facet#topic> a skos:Concept ;
+    skos:definition "The subject matter."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/tag_facet> ;
+    skos:notation "topic" ;
+    skos:prefLabel "Topic"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/tag_facet> .
+
+egora:resource a owl:Class ;
+    rdfs:label "Resource"@en ;
+    rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
+    skos:definition "A saved file that may be used by several activities or other resources."@en .
+
+<https://w3id.org/quantified-education/egora/proficiency_scale> a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
+    skos:definition "Use a course scale only when selected by the teacher or required by verified policy."@en ;
+    skos:hasTopConcept <https://w3id.org/quantified-education/egora/proficiency_scale#bc_k9> ;
+    skos:prefLabel "Proficiency scale"@en ;
+    skos:scopeNote "Based on CASE hasSkillLevel"@en .
+
+egora:success_criterion a owl:Class ;
+    rdfs:label "Success criterion"@en ;
+    rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
+    skos:definition "A stable part of one outcome specifying what would show it has been met."@en .
+
+egora:outcome a owl:Class ;
+    rdfs:label "Outcome"@en ;
+    rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
+    skos:definition "Something the teacher intends learners to know, understand, apply or experience."@en .
+
+<https://w3id.org/quantified-education/egora/adjustment> a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
+    skos:definition "The change to an activity proposed by a variant."@en ;
+    skos:hasTopConcept <https://w3id.org/quantified-education/egora/adjustment#adaptation>,
+        <https://w3id.org/quantified-education/egora/adjustment#modification> ;
+    skos:prefLabel "Adjustment"@en ;
+    skos:scopeNote "Based on B.C. Ministry of Education"@en .
+
+egora:activity a owl:Class ;
+    rdfs:label "Activity"@en ;
+    rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
+    skos:definition "A learner task with a stable identity, its own coverage, materials and conditions."@en .
+
+<https://w3id.org/quantified-education/egora/assessment_purpose> a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
+    skos:definition "The intended use of an assessment in this context."@en ;
+    skos:hasTopConcept <https://w3id.org/quantified-education/egora/assessment_purpose#diagnostic>,
+        <https://w3id.org/quantified-education/egora/assessment_purpose#formative>,
+        <https://w3id.org/quantified-education/egora/assessment_purpose#summative> ;
+    skos:prefLabel "Assessment purpose"@en .
+
+<https://w3id.org/quantified-education/egora/audience> a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
+    rdfs:seeAlso schema:EducationalAudience ;
+    skos:definition "Who may use a resource."@en ;
+    skos:hasTopConcept <https://w3id.org/quantified-education/egora/audience#both>,
+        <https://w3id.org/quantified-education/egora/audience#student>,
+        <https://w3id.org/quantified-education/egora/audience#teacher> ;
+    skos:prefLabel "Audience"@en .
+
+<https://w3id.org/quantified-education/egora/module_policy> a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
+    skos:definition "How a release permits choices within the module."@en ;
+    skos:hasTopConcept <https://w3id.org/quantified-education/egora/module_policy#choosable>,
+        <https://w3id.org/quantified-education/egora/module_policy#fixed>,
+        <https://w3id.org/quantified-education/egora/module_policy#open> ;
+    skos:prefLabel "Module policy"@en .
+
+<https://w3id.org/quantified-education/egora/shown_by> a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
+    skos:definition "Ways a learner may demonstrate a criterion."@en ;
+    skos:hasTopConcept <https://w3id.org/quantified-education/egora/shown_by#conversation>,
+        <https://w3id.org/quantified-education/egora/shown_by#observation>,
+        <https://w3id.org/quantified-education/egora/shown_by#product> ;
+    skos:prefLabel "How a criterion is shown"@en ;
+    skos:scopeNote "Based on Ontario, Growing Success (2010)"@en .
+
+<https://w3id.org/quantified-education/egora/access_mode> a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
+    rdfs:seeAlso schema:accessMode ;
+    skos:definition "How a resource conveys information. A sufficient combination carries all content."@en ;
+    skos:hasTopConcept <https://w3id.org/quantified-education/egora/access_mode#auditory>,
+        <https://w3id.org/quantified-education/egora/access_mode#tactile>,
+        <https://w3id.org/quantified-education/egora/access_mode#textual>,
+        <https://w3id.org/quantified-education/egora/access_mode#visual> ;
+    skos:prefLabel "Access mode"@en .
+
+<https://w3id.org/quantified-education/egora/depth> a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
+    skos:definition "The structure of the response a criterion asks for."@en ;
+    skos:hasTopConcept <https://w3id.org/quantified-education/egora/depth#extended_abstract>,
+        <https://w3id.org/quantified-education/egora/depth#multistructural>,
+        <https://w3id.org/quantified-education/egora/depth#relational>,
+        <https://w3id.org/quantified-education/egora/depth#unistructural> ;
+    skos:prefLabel "Depth"@en ;
+    skos:scopeNote "Based on SOLO (Biggs and Collis, 1982)"@en .
+
+<https://w3id.org/quantified-education/egora/dimension> a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
+    skos:definition "The kind of learning the teacher intends."@en ;
+    skos:hasTopConcept <https://w3id.org/quantified-education/egora/dimension#apply>,
+        <https://w3id.org/quantified-education/egora/dimension#experience>,
+        <https://w3id.org/quantified-education/egora/dimension#know>,
+        <https://w3id.org/quantified-education/egora/dimension#understand> ;
+    skos:prefLabel "Outcome type"@en .
+
+<https://w3id.org/quantified-education/egora/tag_facet> a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
+    rdfs:seeAlso schema:keywords ;
+    skos:definition "The namespace of a declared discovery tag."@en ;
+    skos:hasTopConcept <https://w3id.org/quantified-education/egora/tag_facet#action>,
+        <https://w3id.org/quantified-education/egora/tag_facet#approach>,
+        <https://w3id.org/quantified-education/egora/tag_facet#area>,
+        <https://w3id.org/quantified-education/egora/tag_facet#topic> ;
+    skos:prefLabel "Tag facets"@en .
+
+<https://w3id.org/quantified-education/egora/action> a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
+    skos:definition "Preferred learner actions. Other actions remain valid."@en ;
+    skos:hasTopConcept <https://w3id.org/quantified-education/egora/action#compare-evidence>,
+        <https://w3id.org/quantified-education/egora/action#create>,
+        <https://w3id.org/quantified-education/egora/action#critical-thinking>,
+        <https://w3id.org/quantified-education/egora/action#explain>,
+        <https://w3id.org/quantified-education/egora/action#problem-solving>,
+        <https://w3id.org/quantified-education/egora/action#reflect> ;
+    skos:prefLabel "Action tags"@en .
+
+<https://w3id.org/quantified-education/egora/resource_role> a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
+    skos:definition "What the material does in this use, optionally for a named outcome or criterion."@en ;
+    skos:hasTopConcept <https://w3id.org/quantified-education/egora/resource_role#background>,
+        <https://w3id.org/quantified-education/egora/resource_role#example>,
+        <https://w3id.org/quantified-education/egora/resource_role#extension>,
+        <https://w3id.org/quantified-education/egora/resource_role#instruction>,
+        <https://w3id.org/quantified-education/egora/resource_role#required>,
+        <https://w3id.org/quantified-education/egora/resource_role#scaffold> ;
+    skos:prefLabel "Resource role"@en .
+
+<https://w3id.org/quantified-education/egora/approach> a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
+    skos:definition "Preferred approaches. Other approaches remain valid."@en ;
+    skos:hasTopConcept <https://w3id.org/quantified-education/egora/approach#cooperative-learning>,
+        <https://w3id.org/quantified-education/egora/approach#critique>,
+        <https://w3id.org/quantified-education/egora/approach#direct-instruction>,
+        <https://w3id.org/quantified-education/egora/approach#discussion>,
+        <https://w3id.org/quantified-education/egora/approach#inquiry>,
+        <https://w3id.org/quantified-education/egora/approach#project-based>,
+        <https://w3id.org/quantified-education/egora/approach#retrieval-practice>,
+        <https://w3id.org/quantified-education/egora/approach#worked-examples> ;
+    skos:prefLabel "Approach tags"@en .
+
+<https://w3id.org/quantified-education/egora/resource_kind> a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
+    rdfs:seeAlso schema:learningResourceType ;
+    skos:definition "What a saved resource is, independent of its audience or use in an activity."@en ;
+    skos:hasTopConcept <https://w3id.org/quantified-education/egora/resource_kind#answer_key>,
+        <https://w3id.org/quantified-education/egora/resource_kind#assessment>,
+        <https://w3id.org/quantified-education/egora/resource_kind#dataset>,
+        <https://w3id.org/quantified-education/egora/resource_kind#handout>,
+        <https://w3id.org/quantified-education/egora/resource_kind#lesson_plan>,
+        <https://w3id.org/quantified-education/egora/resource_kind#media>,
+        <https://w3id.org/quantified-education/egora/resource_kind#package>,
+        <https://w3id.org/quantified-education/egora/resource_kind#reading>,
+        <https://w3id.org/quantified-education/egora/resource_kind#rubric>,
+        <https://w3id.org/quantified-education/egora/resource_kind#slides>,
+        <https://w3id.org/quantified-education/egora/resource_kind#task_brief>,
+        <https://w3id.org/quantified-education/egora/resource_kind#unit_plan>,
+        <https://w3id.org/quantified-education/egora/resource_kind#worksheet> ;
+    skos:prefLabel "Resource kind"@en .
+
+<https://w3id.org/quantified-education/egora/area> a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
+    skos:definition "A declared part of teaching work. Up to three distinct areas may be declared."@en ;
+    skos:hasTopConcept <https://w3id.org/quantified-education/egora/area#assessment>,
+        <https://w3id.org/quantified-education/egora/area#challenge>,
+        <https://w3id.org/quantified-education/egora/area#communication>,
+        <https://w3id.org/quantified-education/egora/area#curriculum>,
+        <https://w3id.org/quantified-education/egora/area#engagement>,
+        <https://w3id.org/quantified-education/egora/area#indigenous>,
+        <https://w3id.org/quantified-education/egora/area#language>,
+        <https://w3id.org/quantified-education/egora/area#media>,
+        <https://w3id.org/quantified-education/egora/area#pacing>,
+        <https://w3id.org/quantified-education/egora/area#safety>,
+        <https://w3id.org/quantified-education/egora/area#sources>,
+        <https://w3id.org/quantified-education/egora/area#structure>,
+        <https://w3id.org/quantified-education/egora/area#supports>,
+        <https://w3id.org/quantified-education/egora/area#tools> ;
+    skos:prefLabel "Area"@en .
+
+<https://w3id.org/quantified-education/egora> a owl:Ontology ;
+    dcterms:description "The classes, relationships and controlled vocabularies Egora uses to describe a teacher's course: outcomes and their success criteria, modules, activities, resources, and their alignment to official curricula. Egora reuses an existing term wherever one exists (schema.org, SKOS, Web Annotation) and defines its own only where none does."@en ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-07" ;
+    dcterms:publisher "Quantified Education" ;
+    dcterms:title "Egora course ontology"@en ;
+    owl:versionInfo "0.1.0" .
+
