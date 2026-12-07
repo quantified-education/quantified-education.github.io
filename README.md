@@ -21,11 +21,18 @@ The public home of Quantified Education's open vocabularies, served at
 
 ## Rebuilding
 
+Egora's CI rebuilds and pushes this site automatically whenever its ontology
+file changes on `master` (`.github/workflows/publish-vocabulary.yml` in Egora's
+repository). It writes with a deploy key limited to this repository. To rebuild
+by hand:
+
 ```bash
 pip install rdflib pyyaml
 python tools/build_egora.py path/to/backend/ontology/egora.yaml
 ```
 
-The build fails if any published identifier has no matching anchor on its page.
+The build fails if any published identifier has no matching anchor on its page,
+or if a change would remove an identifier that is already published. When
+nothing public changed, the build leaves every file as it was.
 
 Content is published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

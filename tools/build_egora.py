@@ -22,6 +22,7 @@ from pathlib import Path
 
 import yaml
 from rdflib import Graph, Literal, Namespace, URIRef
+from rdflib.compare import isomorphic
 from rdflib.namespace import DCTERMS, OWL, RDF, RDFS, SKOS
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -131,7 +132,7 @@ redirect here.</p>
 """
 
 
-def build_graph(model: dict) -> Graph:
+def build_graph(model: dict, modified: str) -> Graph:
     g = Graph(bind_namespaces="none")
     g.bind("rdf", RDF)
     g.bind("rdfs", RDFS)
@@ -146,7 +147,7 @@ def build_graph(model: dict) -> Graph:
     g.add((onto, DCTERMS.description, Literal(DESCRIPTION, lang="en")))
     g.add((onto, DCTERMS.publisher, Literal("Quantified Education")))
     g.add((onto, DCTERMS.license, URIRef(LICENSE)))
-    g.add((onto, DCTERMS.modified, Literal(date.today().isoformat())))
+    g.add((onto, DCTERMS.modified, Literal(modified)))
     g.add((onto, OWL.versionInfo, Literal(VERSION)))
 
     classes = model["classes"]
@@ -341,8 +342,38 @@ def check_anchors(g: Graph) -> None:
             raise SystemExit(f"{iri} has no anchor in {path}")
 
 
+def published(g: Graph) -> set[str]:
+    return {str(s) for s in g.subjects() if str(s).startswith(BASE)}
+
+
+def without_modified(g: Graph) -> Graph:
+    copy = Graph()
+    for triple in g:
+        if triple[1] != DCTERMS.modified:
+            copy.add(triple)
+    return copy
+
+
 def main(source: str) -> None:
     model = yaml.safe_load(Path(source).read_text(encoding="utf-8"))
+    g = build_graph(model, date.today().isoformat())
+
+    turtle = ROOT / "egora.ttl"
+    if turtle.exists():
+        old = Graph().parse(turtle)
+        # A published identifier is permanent: refuse a build that drops one.
+        missing = sorted(published(old) - published(g))
+        if missing:
+            raise SystemExit(
+                "These published identifiers would disappear. Keep the term, "
+                "marked deprecated, rather than removing or renaming it:\n  "
+                + "\n  ".join(missing)
+            )
+        # Keep the old date when nothing public changed, so the build is a no-op.
+        if isomorphic(without_modified(old), without_modified(g)):
+            stamp = old.value(URIRef(BASE), DCTERMS.modified)
+            g = build_graph(model, str(stamp))
+
     out = ROOT / "egora"
     out.mkdir(exist_ok=True)
     (out / "index.html").write_text(overview(model), encoding="utf-8")
@@ -350,9 +381,9 @@ def main(source: str) -> None:
         folder = out / vkey
         folder.mkdir(exist_ok=True)
         (folder / "index.html").write_text(vocabulary_page(vkey, vocab), encoding="utf-8")
-    g = build_graph(model)
-    (ROOT / "egora.ttl").write_text(g.serialize(format="turtle"), encoding="utf-8")
+    turtle.write_text(g.serialize(format="turtle"), encoding="utf-8")
     data = json.loads(g.serialize(format="json-ld", auto_compact=True))
+    data["@graph"].sort(key=lambda node: node["@id"])
     (ROOT / "egora.jsonld").write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     check_anchors(g)
     print(f"{len(set(g.subjects()))} subjects, {len(g)} triples")
