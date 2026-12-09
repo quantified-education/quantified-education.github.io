@@ -373,7 +373,7 @@
       "dcterms:license": {
         "@id": "https://creativecommons.org/licenses/by/4.0/"
       },
-      "dcterms:modified": "2026-12-07",
+      "dcterms:modified": "2026-12-09",
       "dcterms:publisher": "Quantified Education",
       "dcterms:title": {
         "@language": "en",
@@ -639,6 +639,260 @@
       }
     },
     {
+      "@id": "https://w3id.org/quantified-education/egora/activity_format",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/quantified-education/egora"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "How learners respond in an activity."
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "https://w3id.org/quantified-education/egora/activity_format#selected_response"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/activity_format#written_response"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/activity_format#demonstration"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/activity_format#presentation"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/activity_format#product"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/activity_format#conversation"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Activity format"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/activity_format#conversation",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Respond through dialogue."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format"
+      },
+      "skos:notation": "conversation",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Conversation"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/activity_format#demonstration",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Show a skill in action."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format"
+      },
+      "skos:notation": "demonstration",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Demonstration"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/activity_format#presentation",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Present learning to an audience."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format"
+      },
+      "skos:notation": "presentation",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Presentation"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/activity_format#product",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Create an artefact."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format"
+      },
+      "skos:notation": "product",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Product"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/activity_format#selected_response",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Choose among supplied responses."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format"
+      },
+      "skos:notation": "selected_response",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Selected response"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/activity_format#written_response",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Compose a written response."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format"
+      },
+      "skos:notation": "written_response",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Written response"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/adaptation_area",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/quantified-education/egora"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "What an adaptation changes while preserving the core."
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "https://w3id.org/quantified-education/egora/adaptation_area#presentation"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/adaptation_area#response"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/adaptation_area#setting"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/adaptation_area#timing"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Adaptation area"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/adaptation_area#presentation",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Change how information is presented."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/adaptation_area"
+      },
+      "skos:notation": "presentation",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Presentation"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/adaptation_area"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/adaptation_area#response",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Change how learners respond."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/adaptation_area"
+      },
+      "skos:notation": "response",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Response"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/adaptation_area"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/adaptation_area#setting",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Change the environment."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/adaptation_area"
+      },
+      "skos:notation": "setting",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Setting"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/adaptation_area"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/adaptation_area#timing",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Change the timing."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/adaptation_area"
+      },
+      "skos:notation": "timing",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Timing"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/adaptation_area"
+      }
+    },
+    {
       "@id": "https://w3id.org/quantified-education/egora/adjustment",
       "@type": "skos:ConceptScheme",
       "rdfs:isDefinedBy": {
@@ -705,6 +959,133 @@
       },
       "skos:topConceptOf": {
         "@id": "https://w3id.org/quantified-education/egora/adjustment"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/affective_depth",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/quantified-education/egora"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "The attitude demanded by an Apply · Affective criterion."
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "https://w3id.org/quantified-education/egora/affective_depth#notice"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/affective_depth#respond"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/affective_depth#value"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/affective_depth#organise"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/affective_depth#internalise"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Attitude depth"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/affective_depth#internalise",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Consistently acts this way."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/affective_depth"
+      },
+      "skos:notation": "internalise",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Lives by it"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/affective_depth"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/affective_depth#notice",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Recognises it when pointed out."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/affective_depth"
+      },
+      "skos:notation": "notice",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Notice"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/affective_depth"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/affective_depth#organise",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Weighs it against other values."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/affective_depth"
+      },
+      "skos:notation": "organise",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Organise"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/affective_depth"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/affective_depth#respond",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Acts on it when asked."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/affective_depth"
+      },
+      "skos:notation": "respond",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Respond"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/affective_depth"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/affective_depth#value",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Chooses it without being asked."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/affective_depth"
+      },
+      "skos:notation": "value",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Value"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/affective_depth"
       }
     },
     {
@@ -1640,6 +2021,646 @@
       }
     },
     {
+      "@id": "https://w3id.org/quantified-education/egora/grouping",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/quantified-education/egora"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "How the learners work in an activity."
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "https://w3id.org/quantified-education/egora/grouping#individual"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/grouping#pair"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/grouping#small_group"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/grouping#whole_class"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Grouping"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/grouping#individual",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Work independently."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/grouping"
+      },
+      "skos:notation": "individual",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Individual"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/grouping"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/grouping#pair",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Work with one partner."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/grouping"
+      },
+      "skos:notation": "pair",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Pair"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/grouping"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/grouping#small_group",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Work in a small group."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/grouping"
+      },
+      "skos:notation": "small_group",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Small group"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/grouping"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/grouping#whole_class",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Work with the whole class."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/grouping"
+      },
+      "skos:notation": "whole_class",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Whole class"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/grouping"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/knowledge_process",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/quantified-education/egora"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A Learning by Design process deliberately chosen for an activity."
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "https://w3id.org/quantified-education/egora/knowledge_process#experiencing_known"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/knowledge_process#experiencing_new"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/knowledge_process#conceptualising_by_naming"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/knowledge_process#conceptualising_with_theory"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/knowledge_process#analysing_functionally"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/knowledge_process#analysing_critically"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/knowledge_process#applying_appropriately"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/knowledge_process#applying_creatively"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Knowledge Process"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/knowledge_process#analysing_critically",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Examine interests and perspectives."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/knowledge_process"
+      },
+      "skos:notation": "analysing_critically",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Analysing critically"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/knowledge_process"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/knowledge_process#analysing_functionally",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Examine how something works."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/knowledge_process"
+      },
+      "skos:notation": "analysing_functionally",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Analysing functionally"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/knowledge_process"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/knowledge_process#applying_appropriately",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Use learning in a fitting context."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/knowledge_process"
+      },
+      "skos:notation": "applying_appropriately",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Applying appropriately"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/knowledge_process"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/knowledge_process#applying_creatively",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Use learning in an original way."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/knowledge_process"
+      },
+      "skos:notation": "applying_creatively",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Applying creatively"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/knowledge_process"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/knowledge_process#conceptualising_by_naming",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Identify and name concepts."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/knowledge_process"
+      },
+      "skos:notation": "conceptualising_by_naming",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Conceptualising by naming"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/knowledge_process"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/knowledge_process#conceptualising_with_theory",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Connect concepts in an explanatory framework."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/knowledge_process"
+      },
+      "skos:notation": "conceptualising_with_theory",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Conceptualising with theory"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/knowledge_process"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/knowledge_process#experiencing_known",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Draw on familiar experiences."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/knowledge_process"
+      },
+      "skos:notation": "experiencing_known",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Experiencing known"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/knowledge_process"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/knowledge_process#experiencing_new",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Encounter unfamiliar situations."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/knowledge_process"
+      },
+      "skos:notation": "experiencing_new",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Experiencing new"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/knowledge_process"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/learning_family",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/quantified-education/egora"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "The broader family to which a criterion's kind belongs."
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "https://w3id.org/quantified-education/egora/learning_family#knowledge"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/learning_family#thinking"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/learning_family#body"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/learning_family#people_and_values"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Family of learning"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/learning_family#body",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Learning through movement and the senses."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/learning_family"
+      },
+      "skos:notation": "body",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Body"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/learning_family"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/learning_family#knowledge",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Facts, concepts and methods."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/learning_family"
+      },
+      "skos:notation": "knowledge",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Knowledge"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/learning_family"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/learning_family#people_and_values",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Relations, attitudes and behaviour."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/learning_family"
+      },
+      "skos:notation": "people_and_values",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "People and values"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/learning_family"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/learning_family#thinking",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Decisions, judgments, original ideas and reflection."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/learning_family"
+      },
+      "skos:notation": "thinking",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Thinking"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/learning_family"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/learning_kind",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/quantified-education/egora"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "The kind of learning a single success criterion asks for."
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "https://w3id.org/quantified-education/egora/learning_kind#factual"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/learning_kind#conceptual"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/learning_kind#procedural"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/learning_kind#strategic"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/learning_kind#critical"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/learning_kind#creative"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/learning_kind#reflective"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/learning_kind#physical"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/learning_kind#social"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/learning_kind#affective"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Kind of learning"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/learning_kind#affective",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Attitudes, values and behaviour."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/learning_kind"
+      },
+      "skos:notation": "affective",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Affective"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/learning_kind"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/learning_kind#conceptual",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Big ideas and how they connect."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/learning_kind"
+      },
+      "skos:notation": "conceptual",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Conceptual"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/learning_kind"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/learning_kind#creative",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Generating and originating ideas."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/learning_kind"
+      },
+      "skos:notation": "creative",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Creative"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/learning_kind"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/learning_kind#critical",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Judging claims, evidence and quality."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/learning_kind"
+      },
+      "skos:notation": "critical",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Critical"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/learning_kind"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/learning_kind#factual",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Facts, terms and rules."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/learning_kind"
+      },
+      "skos:notation": "factual",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Factual"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/learning_kind"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/learning_kind#physical",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Movement, coordination, hands and senses."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/learning_kind"
+      },
+      "skos:notation": "physical",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Physical"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/learning_kind"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/learning_kind#procedural",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Steps, methods and techniques."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/learning_kind"
+      },
+      "skos:notation": "procedural",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Procedural"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/learning_kind"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/learning_kind#reflective",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Thinking about your own learning."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/learning_kind"
+      },
+      "skos:notation": "reflective",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Reflective"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/learning_kind"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/learning_kind#social",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Collaboration, perspective and belonging."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/learning_kind"
+      },
+      "skos:notation": "social",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Social"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/learning_kind"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/learning_kind#strategic",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Knowing when and which method to choose."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/learning_kind"
+      },
+      "skos:notation": "strategic",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Strategic"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/learning_kind"
+      }
+    },
+    {
       "@id": "https://w3id.org/quantified-education/egora/module_policy",
       "@type": "skos:ConceptScheme",
       "rdfs:isDefinedBy": {
@@ -1723,6 +2744,238 @@
       }
     },
     {
+      "@id": "https://w3id.org/quantified-education/egora/movement_depth",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/quantified-education/egora"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "The movement demanded by an Apply · Physical criterion."
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "https://w3id.org/quantified-education/egora/movement_depth#imitate"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/movement_depth#practise"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/movement_depth#refine"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/movement_depth#combine"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/movement_depth#automatic"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Movement depth"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/movement_depth#automatic",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Performs fluently without thinking."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/movement_depth"
+      },
+      "skos:notation": "automatic",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Automatic"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/movement_depth"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/movement_depth#combine",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Links several skills smoothly."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/movement_depth"
+      },
+      "skos:notation": "combine",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Combine"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/movement_depth"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/movement_depth#imitate",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Copies a demonstration."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/movement_depth"
+      },
+      "skos:notation": "imitate",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Imitate"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/movement_depth"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/movement_depth#practise",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Performs from instruction or memory."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/movement_depth"
+      },
+      "skos:notation": "practise",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Practise"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/movement_depth"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/movement_depth#refine",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Performs accurately without guidance."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/movement_depth"
+      },
+      "skos:notation": "refine",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Refine"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/movement_depth"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/prerequisite_kind",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/quantified-education/egora"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Why an activity requires a prerequisite."
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "https://w3id.org/quantified-education/egora/prerequisite_kind#safety"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/prerequisite_kind#prior_learning"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/prerequisite_kind#equipment"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/prerequisite_kind#permission"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Prerequisite kind"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/prerequisite_kind#equipment",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Have the required equipment."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/prerequisite_kind"
+      },
+      "skos:notation": "equipment",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Equipment"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/prerequisite_kind"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/prerequisite_kind#permission",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Obtain the required permission."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/prerequisite_kind"
+      },
+      "skos:notation": "permission",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Permission"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/prerequisite_kind"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/prerequisite_kind#prior_learning",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Bring earlier learning."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/prerequisite_kind"
+      },
+      "skos:notation": "prior_learning",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Prior learning"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/prerequisite_kind"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/prerequisite_kind#safety",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Meet a safety requirement."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/prerequisite_kind"
+      },
+      "skos:notation": "safety",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Safety"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/prerequisite_kind"
+      }
+    },
+    {
       "@id": "https://w3id.org/quantified-education/egora/proficiency_scale",
       "@type": "skos:ConceptScheme",
       "rdfs:isDefinedBy": {
@@ -1732,9 +2985,14 @@
         "@language": "en",
         "@value": "Use a course scale only when selected by the teacher or required by verified policy."
       },
-      "skos:hasTopConcept": {
-        "@id": "https://w3id.org/quantified-education/egora/proficiency_scale#bc_k9"
-      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "https://w3id.org/quantified-education/egora/proficiency_scale#bc_k9"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/proficiency_scale#bc_10_12"
+        }
+      ],
       "skos:prefLabel": {
         "@language": "en",
         "@value": "Proficiency scale"
@@ -1742,6 +3000,29 @@
       "skos:scopeNote": {
         "@language": "en",
         "@value": "Based on CASE hasSkillLevel"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/proficiency_scale#bc_10_12",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Reporting scale offered to B.C. Grades 10–12 courses. Teachers judge percentages."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/proficiency_scale"
+      },
+      "skos:notation": "bc_10_12",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "B.C. Grades 10–12 letter grades"
+      },
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Corresponds to Provincial Letter Grades Order, section 4, Table 1"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/proficiency_scale"
       }
     },
     {
@@ -1806,6 +3087,9 @@
           "@id": "https://w3id.org/quantified-education/egora/resource_kind#rubric"
         },
         {
+          "@id": "https://w3id.org/quantified-education/egora/resource_kind#checklist"
+        },
+        {
           "@id": "https://w3id.org/quantified-education/egora/resource_kind#answer_key"
         },
         {
@@ -1867,6 +3151,29 @@
       "skos:scopeNote": {
         "@language": "en",
         "@value": "Corresponds to LRMI Assessment"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/resource_kind"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/resource_kind#checklist",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A list used to check for specified features of work."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/resource_kind"
+      },
+      "skos:notation": "checklist",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Checklist"
+      },
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Corresponds to LRMI Supporting Document"
       },
       "skos:topConceptOf": {
         "@id": "https://w3id.org/quantified-education/egora/resource_kind"
