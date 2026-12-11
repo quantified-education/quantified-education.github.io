@@ -1,7 +1,7 @@
 """Build the public Egora vocabulary pages from Egora's ontology file.
 
 Usage:
-    python tools/build_egora.py path/to/backend/ontology/egora.yaml
+    python tools/build_egora.py path/to/backend/ontology/egora.yaml [--reference-release DIRECTORY]
 
 Writes egora/index.html, one page per vocabulary under egora/<name>/,
 egora.ttl and egora.jsonld. Only the public meaning of each term is copied:
@@ -14,10 +14,10 @@ a retired term is marked deprecated, never reused.
 
 from __future__ import annotations
 
+import argparse
 import html
 import json
 import re
-import sys
 from datetime import date
 from html.parser import HTMLParser
 from pathlib import Path
@@ -198,8 +198,16 @@ def build_graph(model: dict, modified: str) -> Graph:
             g.add((concept, SKOS.prefLabel, Literal(value["label"], lang="en")))
             g.add((concept, SKOS.definition, Literal(value["definition"], lang="en")))
             g.add((concept, SKOS.notation, Literal(value_key)))
+            if value.get("retired"):
+                g.add((concept, OWL.deprecated, Literal(True)))
+            parent_vocab = {"learning_kind": "learning_family", "task_type": "activity_format"}.get(vkey)
+            if parent_vocab and value.get("broader"):
+                g.add((concept, SKOS.broader, URIRef(f"{BASE}/{parent_vocab}#{value['broader']}")))
             if value.get("mapping"):
-                g.add((concept, SKOS.scopeNote, Literal("Corresponds to " + value["mapping"], lang="en")))
+                if is_url(value["mapping"]):
+                    g.add((concept, RDFS.seeAlso, URIRef(value["mapping"])))
+                else:
+                    g.add((concept, SKOS.scopeNote, Literal("Corresponds to " + value["mapping"], lang="en")))
     return g
 
 
@@ -210,12 +218,18 @@ def retain_reference_scheme(old: Graph, graph: Graph) -> None:
     """The installed B.C. release is supplied separately from the ontology YAML."""
     if (BC_SCHEME, RDF.type, SKOS.ConceptScheme) not in old:
         return
+    # The scheme describes the incoming edition. Its earlier items remain resolvable.
+    graph.remove((BC_SCHEME, None, None))
     for triple in old.triples((BC_SCHEME, None, None)):
         graph.add(triple)
     for subject in old.subjects(SKOS.inScheme, BC_SCHEME):
         if not re.fullmatch(re.escape(BASE) + r"#bc-[0-9a-f]{64}", str(subject)):
             raise ValueError("Unexpected identifier in the B.C. scheme.")
-        for triple in old.triples((subject, None, None)):
+        incoming = set(old.triples((subject, None, None)))
+        previous = set(graph.triples((subject, None, None)))
+        if previous and previous != incoming:
+            raise ValueError(f"Conflicting published reference item: {subject}")
+        for triple in incoming:
             graph.add(triple)
 
 
@@ -228,7 +242,7 @@ def reference_section(graph: Graph) -> str:
         credit = graph.value(subject, DCTERMS.creator)
         source = str(graph.value(subject, DCTERMS.source) or "")
         location = urlsplit(source)
-        if (not wording or not credit or location.scheme != "https" or location.netloc != "curriculum.gov.bc.ca"
+        if (not wording or str(credit) != "B.C. Ministry of Education and Child Care" or location.scheme != "https" or location.netloc != "curriculum.gov.bc.ca"
                 or not location.path.startswith("/curriculum/")):
             raise ValueError(f"Missing attributed Ministry wording or official source on {subject}.")
         anchor = str(subject).split("#", 1)[1]
@@ -408,14 +422,26 @@ def without_modified(g: Graph) -> Graph:
     return copy
 
 
-def main(source: str) -> None:
+def main(source: str, reference_release: Path | None = None) -> None:
     model = yaml.safe_load(Path(source).read_text(encoding="utf-8"))
     g = build_graph(model, date.today().isoformat())
 
     turtle = ROOT / "egora.ttl"
-    if turtle.exists():
-        old = Graph().parse(turtle)
-        retain_reference_scheme(old, g)
+    old = Graph().parse(turtle) if turtle.exists() else Graph()
+    retain_reference_scheme(old, g)
+    if reference_release is not None:
+        if reference_release.resolve() == ROOT.resolve():
+            raise ValueError("Stage the release in a separate directory to preserve the published ledger.")
+        release = Graph().parse(reference_release / "egora.ttl")
+        jsonld = Graph().parse(reference_release / "egora.jsonld", format="json-ld")
+        if not isomorphic(release, jsonld) or (BC_SCHEME, RDF.type, SKOS.ConceptScheme) not in release:
+            raise ValueError("The staged Turtle and JSON-LD must agree and contain the B.C. reference edition.")
+        retain_reference_scheme(release, g)
+        # Refuse to discard information in the author's release due to publisher drift.
+        unsupported = release - g
+        if any(p != DCTERMS.modified for _, p, _ in unsupported):
+            raise ValueError("The staged release contains terms or facts absent from the supplied ontology.")
+    if len(old):
         # A published identifier is permanent: refuse a build that drops one.
         missing = sorted(published(old) - published(g))
         if missing:
@@ -437,15 +463,17 @@ def main(source: str) -> None:
         folder = out / vkey
         folder.mkdir(exist_ok=True)
         (folder / "index.html").write_text(vocabulary_page(vkey, vocab), encoding="utf-8")
-    turtle.write_text(g.serialize(format="turtle"), encoding="utf-8")
+    turtle.write_text(g.serialize(format="turtle"), encoding="utf-8", newline="\n")
     data = json.loads(g.serialize(format="json-ld", auto_compact=True))
     data["@graph"].sort(key=lambda node: node["@id"])
-    (ROOT / "egora.jsonld").write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    (ROOT / "egora.jsonld").write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
     check_anchors(g)
     print(f"{len(set(g.subjects()))} subjects, {len(g)} triples")
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 2:
-        raise SystemExit(__doc__)
-    main(sys.argv[1])
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("ontology")
+    parser.add_argument("--reference-release", type=Path, help="Directory containing the staged Turtle and JSON-LD.")
+    args = parser.parse_args()
+    main(args.ontology, args.reference_release)

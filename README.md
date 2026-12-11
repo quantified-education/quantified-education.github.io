@@ -36,8 +36,15 @@ or if a change would remove an identifier that is already published. When
 nothing public changed, the build leaves every file as it was.
 
 The ontology's own definitions are published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-A separately installed B.C. reference edition retains its item-level Ministry
-credit, official links and rights. To install an edition, copy the verified
-`backend/ontology/public/egora.ttl` and `egora.jsonld` from Egora to the
-root of this repository and run the builder with the matching ontology YAML.
-Subsequent vocabulary builds preserve the installed reference concepts.
+B.C. reference editions retain their item-level Ministry credit, official links
+and rights. Leave the published root files in place. Stage the verified
+`backend/ontology/public/egora.ttl` and `egora.jsonld` together in a separate
+directory, or point directly at the matching Egora checkout:
+
+```bash
+python tools/build_egora.py ../egora-antigravity/backend/ontology/egora.yaml --reference-release ../egora-antigravity/backend/ontology/public
+```
+
+The publisher validates both serializations, carries forward previously
+published identifiers and writes the new pages and root RDF files. Subsequent
+YAML-only builds preserve the installed reference concepts.

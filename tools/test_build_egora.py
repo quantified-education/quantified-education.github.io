@@ -53,8 +53,8 @@ class PermanentIdentifiers(unittest.TestCase):
             installed = build.build_graph(model, "2026-12-10")
             installed.add((build.BC_SCHEME, RDF.type, SKOS.ConceptScheme))
             for predicate, obj in [(RDF.type, SKOS.Concept), (SKOS.inScheme, build.BC_SCHEME),
-                                   (SKOS.prefLabel, Literal("Synthetic <example>")), (DCTERMS.source, source),
-                                   (DCTERMS.creator, Literal("Synthetic credit")), (DCTERMS.rights, Literal("Fixture only"))]:
+                                   (SKOS.prefLabel, Literal("Synthetic <example>\nSecond line")), (DCTERMS.source, source),
+                                   (DCTERMS.creator, Literal("B.C. Ministry of Education and Child Care")), (DCTERMS.rights, Literal("Fixture only"))]:
                 installed.add((item, predicate, obj))
             installed.serialize(root / "egora.ttl", format="turtle")
             build.main(str(ontology))
@@ -63,7 +63,33 @@ class PermanentIdentifiers(unittest.TestCase):
             self.assertTrue(isomorphic(rebuilt, Graph().parse(root / "egora.jsonld", format="json-ld")))
             html = (root / "egora/index.html").read_text("utf-8")
             self.assertIn('Synthetic &lt;example&gt;', html)
-            self.assertIn(f'<a href="{source}">Synthetic credit</a>', html)
+            self.assertIn(f'<a href="{source}">B.C. Ministry of Education and Child Care</a>', html)
+            # Install another version without overwriting the published baseline.
+            staged = root / "incoming"
+            staged.mkdir()
+            new_item = build.NS["bc-" + "b" * 64]
+            latest = build.build_graph(model, "2026-12-12")
+            latest.add((build.BC_SCHEME, RDF.type, SKOS.ConceptScheme))
+            latest.add((build.BC_SCHEME, OWL.versionInfo, Literal("second")))
+            for _, predicate, obj in installed.triples((item, None, None)):
+                latest.add((new_item, predicate, obj))
+            latest.serialize(staged / "egora.ttl", format="turtle")
+            latest.serialize(staged / "egora.jsonld", format="json-ld")
+            build.main(str(ontology), staged)
+            build.main(str(ontology))
+            combined = Graph().parse(root / "egora.ttl")
+            self.assertEqual({item, new_item}, set(combined.subjects(SKOS.inScheme, build.BC_SCHEME)))
+            self.assertEqual(set(combined.objects(build.BC_SCHEME, OWL.versionInfo)), {Literal("second")})
+            self.assertTrue(isomorphic(combined, Graph().parse(root / "egora.jsonld", format="json-ld")))
+            markup = (root / "egora/index.html").read_text("utf-8")
+            for term in (item, new_item):
+                self.assertIn(f'id="{str(term).split("#")[1]}"', markup)
+            latest.set((new_item, DCTERMS.creator, Literal("Incorrect credit")))
+            with self.assertRaisesRegex(ValueError, "official source"):
+                build.reference_section(latest)
+            latest.serialize(staged / "egora.ttl", format="turtle")
+            with self.assertRaisesRegex(ValueError, "must agree"):
+                build.main(str(ontology), staged)
             damaged = Graph().parse(root / "egora.ttl")
             damaged.remove((item, DCTERMS.source, None))
             with self.assertRaisesRegex(ValueError, "official source"):
