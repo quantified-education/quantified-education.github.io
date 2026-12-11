@@ -35,4 +35,9 @@ The build fails if any published identifier has no matching anchor on its page,
 or if a change would remove an identifier that is already published. When
 nothing public changed, the build leaves every file as it was.
 
-Content is published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+The ontology's own definitions are published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+A separately installed B.C. reference edition retains its item-level Ministry
+credit, official links and rights. To install an edition, copy the verified
+`backend/ontology/public/egora.ttl` and `egora.jsonld` from Egora to the
+root of this repository and run the builder with the matching ontology YAML.
+Subsequent vocabulary builds preserve the installed reference concepts.
