@@ -42,6 +42,21 @@ class PermanentIdentifiers(unittest.TestCase):
             with self.assertRaisesRegex(SystemExit, r"#uses"):
                 publish()
 
+    def test_retired_scheme_marks_its_values_and_keeps_their_links(self):
+        vocab = {"label": "Historical evidence", "definition": "Synthetic vocabulary.", "retired": True,
+                 "values": {v: {"label": v, "definition": "Synthetic value."} for v in ("product", "observation", "conversation")}}
+        current = {"label": "Current", "definition": "Current vocabulary.", "values": {"active": vocab["values"]["product"]}}
+        model = dict(classes={}, predicates={}, vocabularies={"shown_by": vocab, "current": current})
+        graph = build.build_graph(model, "2026-12-10")
+        scheme = build.BASE + "/shown_by"
+        expected = {URIRef(scheme), *(URIRef(scheme + "#" + v) for v in vocab["values"])}
+        self.assertEqual(set(graph.subjects(OWL.deprecated, Literal(True))), expected)
+        markup = build.vocabulary_page("shown_by", vocab)
+        for value in vocab["values"]:
+            self.assertIn(f'id="{value}"', markup)
+        self.assertIn("Published identifiers remain available", markup)
+        self.assertNotIn("Retired", build.vocabulary_page("current", current))
+
     def test_installed_reference_edition_keeps_attribution_and_working_anchors(self):
         item = build.NS["bc-" + "a" * 64]
         source = URIRef("https://curriculum.gov.bc.ca/curriculum/synthetic/k/example")

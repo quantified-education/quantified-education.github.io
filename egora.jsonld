@@ -4046,6 +4046,7 @@
     {
       "@id": "https://w3id.org/quantified-education/egora/shown_by",
       "@type": "skos:ConceptScheme",
+      "owl:deprecated": true,
       "rdfs:isDefinedBy": {
         "@id": "https://w3id.org/quantified-education/egora"
       },
@@ -4076,6 +4077,7 @@
     {
       "@id": "https://w3id.org/quantified-education/egora/shown_by#conversation",
       "@type": "skos:Concept",
+      "owl:deprecated": true,
       "skos:definition": {
         "@language": "en",
         "@value": "Discuss the learning with the learner."
@@ -4095,6 +4097,7 @@
     {
       "@id": "https://w3id.org/quantified-education/egora/shown_by#observation",
       "@type": "skos:Concept",
+      "owl:deprecated": true,
       "skos:definition": {
         "@language": "en",
         "@value": "Observe a performance."
@@ -4114,6 +4117,7 @@
     {
       "@id": "https://w3id.org/quantified-education/egora/shown_by#product",
       "@type": "skos:Concept",
+      "owl:deprecated": true,
       "skos:definition": {
         "@language": "en",
         "@value": "Examine a piece of work."
