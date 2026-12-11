@@ -373,7 +373,7 @@
       "dcterms:license": {
         "@id": "https://creativecommons.org/licenses/by/4.0/"
       },
-      "dcterms:modified": "2026-12-09",
+      "dcterms:modified": "2026-12-11",
       "dcterms:publisher": "Quantified Education",
       "dcterms:title": {
         "@language": "en",
@@ -788,6 +788,243 @@
       }
     },
     {
+      "@id": "https://w3id.org/quantified-education/egora/activity_purpose",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/quantified-education/egora"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "The main job of a designed activity."
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "https://w3id.org/quantified-education/egora/activity_purpose#engage"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/activity_purpose#diagnose"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/activity_purpose#explore"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/activity_purpose#teach"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/activity_purpose#practise"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/activity_purpose#apply"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/activity_purpose#formative"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/activity_purpose#self_peer"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/activity_purpose#summative"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/activity_purpose#reflect"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Activity purpose"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/activity_purpose#apply",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Use learning in a new situation or build and revise a project."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_purpose"
+      },
+      "skos:notation": "apply",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Apply"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_purpose"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/activity_purpose#diagnose",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Find learners' starting points before teaching."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_purpose"
+      },
+      "skos:notation": "diagnose",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Diagnose"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_purpose"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/activity_purpose#engage",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Spark interest, launch a project, or orient learners."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_purpose"
+      },
+      "skos:notation": "engage",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Engage"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_purpose"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/activity_purpose#explore",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Investigate a question before receiving an explanation."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_purpose"
+      },
+      "skos:notation": "explore",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Explore"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_purpose"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/activity_purpose#formative",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Check understanding to inform feedback and next steps."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_purpose"
+      },
+      "skos:notation": "formative",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Formative"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_purpose"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/activity_purpose#practise",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Rehearse through guided, independent, retrieval or spaced practice."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_purpose"
+      },
+      "skos:notation": "practise",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Practise"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_purpose"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/activity_purpose#reflect",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Synthesise learning, review progress and set goals."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_purpose"
+      },
+      "skos:notation": "reflect",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Review and reflect"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_purpose"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/activity_purpose#self_peer",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Judge one's own or a peer's work against criteria."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_purpose"
+      },
+      "skos:notation": "self_peer",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Self or peer assessment"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_purpose"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/activity_purpose#summative",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Assess learning for reporting."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_purpose"
+      },
+      "skos:notation": "summative",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Summative"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_purpose"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/activity_purpose#teach",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Introduce new learning through explanation, modelling, reading or video."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_purpose"
+      },
+      "skos:notation": "teach",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Teach"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_purpose"
+      }
+    },
+    {
       "@id": "https://w3id.org/quantified-education/egora/adaptation_area",
       "@type": "skos:ConceptScheme",
       "rdfs:isDefinedBy": {
@@ -798,6 +1035,9 @@
         "@value": "What an adaptation changes while preserving the core."
       },
       "skos:hasTopConcept": [
+        {
+          "@id": "https://w3id.org/quantified-education/egora/adaptation_area#representation"
+        },
         {
           "@id": "https://w3id.org/quantified-education/egora/adaptation_area#presentation"
         },
@@ -819,9 +1059,10 @@
     {
       "@id": "https://w3id.org/quantified-education/egora/adaptation_area#presentation",
       "@type": "skos:Concept",
+      "owl:deprecated": true,
       "skos:definition": {
         "@language": "en",
-        "@value": "Change how information is presented."
+        "@value": "Historical name for representation."
       },
       "skos:inScheme": {
         "@id": "https://w3id.org/quantified-education/egora/adaptation_area"
@@ -830,6 +1071,25 @@
       "skos:prefLabel": {
         "@language": "en",
         "@value": "Presentation"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/adaptation_area"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/adaptation_area#representation",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Change how information is presented."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/adaptation_area"
+      },
+      "skos:notation": "representation",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Representation"
       },
       "skos:topConceptOf": {
         "@id": "https://w3id.org/quantified-education/egora/adaptation_area"
@@ -2126,6 +2386,111 @@
       }
     },
     {
+      "@id": "https://w3id.org/quantified-education/egora/judge",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/quantified-education/egora"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Who is intended to judge the work in this design."
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "https://w3id.org/quantified-education/egora/judge#teacher"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/judge#self"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/judge#peer"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/judge#automatic"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Judge"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/judge#automatic",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A system checks the work automatically."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/judge"
+      },
+      "skos:notation": "automatic",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Automatic"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/judge"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/judge#peer",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Peers judge the work."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/judge"
+      },
+      "skos:notation": "peer",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Peer"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/judge"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/judge#self",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "The learner judges their own work."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/judge"
+      },
+      "skos:notation": "self",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Self"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/judge"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/judge#teacher",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A teacher judges the work."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/judge"
+      },
+      "skos:notation": "teacher",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Teacher"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/judge"
+      }
+    },
+    {
       "@id": "https://w3id.org/quantified-education/egora/knowledge_process",
       "@type": "skos:ConceptScheme",
       "rdfs:isDefinedBy": {
@@ -2473,6 +2838,9 @@
     {
       "@id": "https://w3id.org/quantified-education/egora/learning_kind#affective",
       "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "https://w3id.org/quantified-education/egora/learning_family#people_and_values"
+      },
       "skos:definition": {
         "@language": "en",
         "@value": "Attitudes, values and behaviour."
@@ -2492,6 +2860,9 @@
     {
       "@id": "https://w3id.org/quantified-education/egora/learning_kind#conceptual",
       "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "https://w3id.org/quantified-education/egora/learning_family#knowledge"
+      },
       "skos:definition": {
         "@language": "en",
         "@value": "Big ideas and how they connect."
@@ -2511,6 +2882,9 @@
     {
       "@id": "https://w3id.org/quantified-education/egora/learning_kind#creative",
       "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "https://w3id.org/quantified-education/egora/learning_family#thinking"
+      },
       "skos:definition": {
         "@language": "en",
         "@value": "Generating and originating ideas."
@@ -2530,6 +2904,9 @@
     {
       "@id": "https://w3id.org/quantified-education/egora/learning_kind#critical",
       "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "https://w3id.org/quantified-education/egora/learning_family#thinking"
+      },
       "skos:definition": {
         "@language": "en",
         "@value": "Judging claims, evidence and quality."
@@ -2549,6 +2926,9 @@
     {
       "@id": "https://w3id.org/quantified-education/egora/learning_kind#factual",
       "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "https://w3id.org/quantified-education/egora/learning_family#knowledge"
+      },
       "skos:definition": {
         "@language": "en",
         "@value": "Facts, terms and rules."
@@ -2568,6 +2948,9 @@
     {
       "@id": "https://w3id.org/quantified-education/egora/learning_kind#physical",
       "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "https://w3id.org/quantified-education/egora/learning_family#body"
+      },
       "skos:definition": {
         "@language": "en",
         "@value": "Movement, coordination, hands and senses."
@@ -2587,6 +2970,9 @@
     {
       "@id": "https://w3id.org/quantified-education/egora/learning_kind#procedural",
       "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "https://w3id.org/quantified-education/egora/learning_family#knowledge"
+      },
       "skos:definition": {
         "@language": "en",
         "@value": "Steps, methods and techniques."
@@ -2606,6 +2992,9 @@
     {
       "@id": "https://w3id.org/quantified-education/egora/learning_kind#reflective",
       "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "https://w3id.org/quantified-education/egora/learning_family#thinking"
+      },
       "skos:definition": {
         "@language": "en",
         "@value": "Thinking about your own learning."
@@ -2625,6 +3014,9 @@
     {
       "@id": "https://w3id.org/quantified-education/egora/learning_kind#social",
       "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "https://w3id.org/quantified-education/egora/learning_family#people_and_values"
+      },
       "skos:definition": {
         "@language": "en",
         "@value": "Collaboration, perspective and belonging."
@@ -2644,6 +3036,9 @@
     {
       "@id": "https://w3id.org/quantified-education/egora/learning_kind#strategic",
       "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "https://w3id.org/quantified-education/egora/learning_family#thinking"
+      },
       "skos:definition": {
         "@language": "en",
         "@value": "Knowing when and which method to choose."
@@ -2871,6 +3266,67 @@
       }
     },
     {
+      "@id": "https://w3id.org/quantified-education/egora/pacing",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/quantified-education/egora"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "When learners participate in the activity."
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "https://w3id.org/quantified-education/egora/pacing#live"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/pacing#self_paced"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Pacing"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/pacing#live",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Participate together at a scheduled time."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/pacing"
+      },
+      "skos:notation": "live",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Live"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/pacing"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/pacing#self_paced",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Work at a time chosen by the learner."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/pacing"
+      },
+      "skos:notation": "self_paced",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Self-paced"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/pacing"
+      }
+    },
+    {
       "@id": "https://w3id.org/quantified-education/egora/prerequisite_kind",
       "@type": "skos:ConceptScheme",
       "rdfs:isDefinedBy": {
@@ -2902,6 +3358,7 @@
     {
       "@id": "https://w3id.org/quantified-education/egora/prerequisite_kind#equipment",
       "@type": "skos:Concept",
+      "owl:deprecated": true,
       "skos:definition": {
         "@language": "en",
         "@value": "Have the required equipment."
@@ -2921,6 +3378,7 @@
     {
       "@id": "https://w3id.org/quantified-education/egora/prerequisite_kind#permission",
       "@type": "skos:Concept",
+      "owl:deprecated": true,
       "skos:definition": {
         "@language": "en",
         "@value": "Obtain the required permission."
@@ -3778,6 +4236,748 @@
       },
       "skos:topConceptOf": {
         "@id": "https://w3id.org/quantified-education/egora/tag_facet"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/task_type",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/quantified-education/egora"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "What learners do or hand in, with the usual upper reach on the SOLO ladder."
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "https://w3id.org/quantified-education/egora/task_type#multiple_choice"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/task_type#true_false"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/task_type#matching"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/task_type#fill_in"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/task_type#label_diagram"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/task_type#short_answer"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/task_type#worked_problem"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/task_type#paragraph"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/task_type#essay"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/task_type#report"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/task_type#journal"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/task_type#oral_response"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/task_type#conference"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/task_type#discussion"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/task_type#debate"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/task_type#performance"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/task_type#lab"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/task_type#skill_check"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/task_type#simulation"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/task_type#talk"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/task_type#slideshow"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/task_type#exhibition"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/task_type#project"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/task_type#model"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/task_type#poster"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/task_type#portfolio"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/task_type#program"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/task_type#recording"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/task_type#concept_map"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Task type"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/task_type#concept_map",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format#product"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Map concepts and their relationships."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      },
+      "skos:notation": "concept_map",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Concept map"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/task_type#conference",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format#conversation"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Discuss learning in a conference or interview."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      },
+      "skos:notation": "conference",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Conference"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/task_type#debate",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format#conversation"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Argue and respond to opposing positions."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      },
+      "skos:notation": "debate",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Debate"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/task_type#discussion",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format#conversation"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Discuss ideas live or online."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      },
+      "skos:notation": "discussion",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Discussion"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/task_type#essay",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format#written_response"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Develop a sustained written argument."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      },
+      "skos:notation": "essay",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Essay"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/task_type#exhibition",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format#presentation"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Exhibit or showcase work."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      },
+      "skos:notation": "exhibition",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Exhibition"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/task_type#fill_in",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format#selected_response"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Supply a missing word, number or answer."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      },
+      "skos:notation": "fill_in",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Fill in"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/task_type#journal",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format#written_response"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Keep a journal or learning log."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      },
+      "skos:notation": "journal",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Journal"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/task_type#lab",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format#demonstration"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Carry out a laboratory or practical task."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      },
+      "skos:notation": "lab",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Lab"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/task_type#label_diagram",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format#selected_response"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Identify features on a diagram."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      },
+      "skos:notation": "label_diagram",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Label diagram"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/task_type#matching",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format#selected_response"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Match or order supplied items."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      },
+      "skos:notation": "matching",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Matching"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/task_type#model",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format#product"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Construct a model."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      },
+      "skos:notation": "model",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Model"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/task_type#multiple_choice",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format#selected_response"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Choose an answer from supplied options."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      },
+      "skos:notation": "multiple_choice",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Multiple choice"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/task_type#oral_response",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format#conversation"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Give a live or recorded spoken answer."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      },
+      "skos:notation": "oral_response",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Oral response"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/task_type#paragraph",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format#written_response"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Compose a paragraph."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      },
+      "skos:notation": "paragraph",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Paragraph"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/task_type#performance",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format#demonstration"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Perform for assessment."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      },
+      "skos:notation": "performance",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Performance"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/task_type#portfolio",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format#product"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Assemble a collected product."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      },
+      "skos:notation": "portfolio",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Portfolio"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/task_type#poster",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format#product"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Create a poster."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      },
+      "skos:notation": "poster",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Poster"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/task_type#program",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format#product"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Write a program or code."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      },
+      "skos:notation": "program",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Program"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/task_type#project",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format#product"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Produce a project."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      },
+      "skos:notation": "project",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Project"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/task_type#recording",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format#product"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Produce an audio or video recording."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      },
+      "skos:notation": "recording",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Recording"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/task_type#report",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format#written_response"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Report findings in writing."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      },
+      "skos:notation": "report",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Report"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/task_type#short_answer",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format#written_response"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Write a brief constructed response."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      },
+      "skos:notation": "short_answer",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Short answer"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/task_type#simulation",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format#demonstration"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Perform in a simulation or game."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      },
+      "skos:notation": "simulation",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Simulation"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/task_type#skill_check",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format#demonstration"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Demonstrate a particular skill."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      },
+      "skos:notation": "skill_check",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Skill check"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/task_type#slideshow",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format#presentation"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Present learning through slides."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      },
+      "skos:notation": "slideshow",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Slideshow"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/task_type#talk",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format#presentation"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Deliver a talk."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      },
+      "skos:notation": "talk",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Talk"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/task_type#true_false",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format#selected_response"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Decide whether a statement is true or false."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      },
+      "skos:notation": "true_false",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "True false"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/task_type#worked_problem",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "https://w3id.org/quantified-education/egora/activity_format#written_response"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Show the steps used to solve a problem."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
+      },
+      "skos:notation": "worked_problem",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Worked problem"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/task_type"
       }
     },
     {
