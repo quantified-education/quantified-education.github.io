@@ -18,7 +18,7 @@ import argparse
 import html
 import json
 import re
-from datetime import date
+from datetime import datetime, timezone
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -184,6 +184,8 @@ def build_graph(model: dict, modified: str) -> Graph:
         g.add((scheme, SKOS.prefLabel, Literal(vocab["label"], lang="en")))
         g.add((scheme, SKOS.definition, Literal(vocab["definition"], lang="en")))
         g.add((scheme, RDFS.isDefinedBy, onto))
+        if vocab.get("retired"):
+            g.add((scheme, OWL.deprecated, Literal(True)))
         mapping = vocab.get("mapping")
         if is_url(mapping):
             g.add((scheme, RDFS.seeAlso, URIRef(mapping)))
@@ -198,7 +200,7 @@ def build_graph(model: dict, modified: str) -> Graph:
             g.add((concept, SKOS.prefLabel, Literal(value["label"], lang="en")))
             g.add((concept, SKOS.definition, Literal(value["definition"], lang="en")))
             g.add((concept, SKOS.notation, Literal(value_key)))
-            if value.get("retired"):
+            if vocab.get("retired") or value.get("retired"):
                 g.add((concept, OWL.deprecated, Literal(True)))
             parent_vocab = {"learning_kind": "learning_family", "task_type": "activity_format"}.get(vkey)
             if parent_vocab and value.get("broader"):
@@ -347,17 +349,20 @@ def vocabulary_page(vkey: str, vocab: dict) -> str:
         local = local_name(vkey, value_key)
         iri = f"{reused}{value_key}" if reused else f"{scheme}#{local}"
         mapping = f'<p class="meta">Corresponds to {link(value["mapping"])}</p>' if value.get("mapping") else ""
+        retired = '<p class="note">Retired. Kept for historical records.</p>' if vocab.get("retired") or value.get("retired") else ""
         rows.append(
             f'<tr id="{esc(local)}"><td><a class="anchor" href="#{esc(local)}">{esc(value["label"])}</a>'
             f'<div class="iri">{link(iri) if reused else esc(iri)}</div>'
             f'<div class="meta">Stored as <code>{esc(value_key)}</code></div></td>'
-            f'<td>{esc(value["definition"])}{mapping}</td></tr>'
+            f'<td>{esc(value["definition"])}{retired}{mapping}</td></tr>'
         )
     facts = [
         f"<dt>Identifier</dt><dd><code>{esc(scheme)}</code></dd>" if not reused else
         f"<dt>Values</dt><dd>Terms of {link(reused)}; Egora defines no identifiers of its own here.</dd>",
         "<dt>List</dt><dd>" + ("Closed: only these values are accepted." if vocab.get("closed") else "Open: these are suggestions, and other values are accepted.") + "</dd>",
     ]
+    if vocab.get("retired"):
+        facts.append("<dt>Status</dt><dd>Retired. Published identifiers remain available.</dd>")
     mapping = vocab.get("mapping")
     if mapping and not reused:
         facts.append(f"<dt>Based on</dt><dd>{link(mapping)}</dd>")
@@ -424,7 +429,7 @@ def without_modified(g: Graph) -> Graph:
 
 def main(source: str, reference_release: Path | None = None) -> None:
     model = yaml.safe_load(Path(source).read_text(encoding="utf-8"))
-    g = build_graph(model, date.today().isoformat())
+    g = build_graph(model, datetime.now(timezone.utc).date().isoformat())
 
     turtle = ROOT / "egora.ttl"
     old = Graph().parse(turtle) if turtle.exists() else Graph()

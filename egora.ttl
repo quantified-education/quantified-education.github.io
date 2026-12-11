@@ -1054,6 +1054,7 @@ egora:module a owl:Class ;
     skos:topConceptOf <https://w3id.org/quantified-education/egora/resource_role> .
 
 <https://w3id.org/quantified-education/egora/shown_by#conversation> a skos:Concept ;
+    owl:deprecated true ;
     skos:definition "Discuss the learning with the learner."@en ;
     skos:inScheme <https://w3id.org/quantified-education/egora/shown_by> ;
     skos:notation "conversation" ;
@@ -1061,6 +1062,7 @@ egora:module a owl:Class ;
     skos:topConceptOf <https://w3id.org/quantified-education/egora/shown_by> .
 
 <https://w3id.org/quantified-education/egora/shown_by#observation> a skos:Concept ;
+    owl:deprecated true ;
     skos:definition "Observe a performance."@en ;
     skos:inScheme <https://w3id.org/quantified-education/egora/shown_by> ;
     skos:notation "observation" ;
@@ -1068,6 +1070,7 @@ egora:module a owl:Class ;
     skos:topConceptOf <https://w3id.org/quantified-education/egora/shown_by> .
 
 <https://w3id.org/quantified-education/egora/shown_by#product> a skos:Concept ;
+    owl:deprecated true ;
     skos:definition "Examine a piece of work."@en ;
     skos:inScheme <https://w3id.org/quantified-education/egora/shown_by> ;
     skos:notation "product" ;
@@ -1460,6 +1463,7 @@ egora:activity a owl:Class ;
 
 <https://w3id.org/quantified-education/egora/shown_by> a skos:ConceptScheme ;
     rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
+    owl:deprecated true ;
     skos:definition "Ways a learner may demonstrate a criterion."@en ;
     skos:hasTopConcept <https://w3id.org/quantified-education/egora/shown_by#conversation>,
         <https://w3id.org/quantified-education/egora/shown_by#observation>,
