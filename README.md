@@ -35,4 +35,16 @@ The build fails if any published identifier has no matching anchor on its page,
 or if a change would remove an identifier that is already published. When
 nothing public changed, the build leaves every file as it was.
 
-Content is published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+The ontology's own definitions are published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+B.C. reference editions retain their item-level Ministry credit, official links
+and rights. Leave the published root files in place. Stage the verified
+`backend/ontology/public/egora.ttl` and `egora.jsonld` together in a separate
+directory, or point directly at the matching Egora checkout:
+
+```bash
+python tools/build_egora.py ../egora-antigravity/backend/ontology/egora.yaml --reference-release ../egora-antigravity/backend/ontology/public
+```
+
+The publisher validates both serializations, carries forward previously
+published identifiers and writes the new pages and root RDF files. Subsequent
+YAML-only builds preserve the installed reference concepts.
