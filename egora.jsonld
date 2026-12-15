@@ -203808,6 +203808,21 @@
       }
     },
     {
+      "@id": "egora:learner_group",
+      "@type": "owl:Class",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/quantified-education/egora"
+      },
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "Learner group"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "An anonymous group with shared design needs in this course's class profile."
+      }
+    },
+    {
       "@id": "egora:links_to",
       "@type": "owl:ObjectProperty",
       "rdfs:isDefinedBy": {
@@ -204056,7 +204071,7 @@
       "dcterms:license": {
         "@id": "https://creativecommons.org/licenses/by/4.0/"
       },
-      "dcterms:modified": "2026-12-11",
+      "dcterms:modified": "2026-12-15",
       "dcterms:publisher": "Quantified Education",
       "dcterms:title": {
         "@language": "en",
@@ -204732,11 +204747,36 @@
         },
         {
           "@id": "https://w3id.org/quantified-education/egora/adaptation_area#timing"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/adaptation_area#structure"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/adaptation_area#challenge"
         }
       ],
       "skos:prefLabel": {
         "@language": "en",
         "@value": "Adaptation area"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/adaptation_area#challenge",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Change the challenge on the same criteria."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/adaptation_area"
+      },
+      "skos:notation": "challenge",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Challenge"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/adaptation_area"
       }
     },
     {
@@ -204811,6 +204851,25 @@
       "skos:prefLabel": {
         "@language": "en",
         "@value": "Setting"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/adaptation_area"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/adaptation_area#structure",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Change how a task is broken up and checked."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/adaptation_area"
+      },
+      "skos:notation": "structure",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Structure"
       },
       "skos:topConceptOf": {
         "@id": "https://w3id.org/quantified-education/egora/adaptation_area"
@@ -205945,6 +206004,133 @@
       }
     },
     {
+      "@id": "https://w3id.org/quantified-education/egora/ell_level",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/quantified-education/egora"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "B.C. English Language Learning Standards (2017)."
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "https://w3id.org/quantified-education/egora/ell_level#beginning"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/ell_level#developing"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/ell_level#expanding"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/ell_level#consolidating"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/ell_level#bridging"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "ELL level"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/ell_level#beginning",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "B.C. English Language Learning level: beginning."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/ell_level"
+      },
+      "skos:notation": "beginning",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Beginning"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/ell_level"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/ell_level#bridging",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "B.C. English Language Learning level: bridging."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/ell_level"
+      },
+      "skos:notation": "bridging",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Bridging"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/ell_level"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/ell_level#consolidating",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "B.C. English Language Learning level: consolidating."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/ell_level"
+      },
+      "skos:notation": "consolidating",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Consolidating"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/ell_level"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/ell_level#developing",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "B.C. English Language Learning level: developing."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/ell_level"
+      },
+      "skos:notation": "developing",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Developing"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/ell_level"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/ell_level#expanding",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "B.C. English Language Learning level: expanding."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/ell_level"
+      },
+      "skos:notation": "expanding",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Expanding"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/ell_level"
+      }
+    },
+    {
       "@id": "https://w3id.org/quantified-education/egora/framework_item_type",
       "@type": "skos:ConceptScheme",
       "rdfs:isDefinedBy": {
@@ -206364,6 +206550,309 @@
       },
       "skos:topConceptOf": {
         "@id": "https://w3id.org/quantified-education/egora/knowledge_process"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/learner_need",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/quantified-education/egora"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A shared barrier in the work or a need for challenge."
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "https://w3id.org/quantified-education/egora/learner_need#reading_level"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/learner_need#writing_access"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/learner_need#learning_english"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/learner_need#sensory_physical"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/learner_need#getting_started"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/learner_need#staying_focused"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/learner_need#keeping_organized"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/learner_need#processing_time"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/learner_need#predictability"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/learner_need#regulation"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/learner_need#working_with_others"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/learner_need#unfinished_learning"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/learner_need#ready_for_more"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Learner need"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/learner_need#getting_started",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Stalls at the start of a task."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/learner_need"
+      },
+      "skos:notation": "getting_started",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Getting started"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/learner_need"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/learner_need#keeping_organized",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Loses track of work with many steps."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/learner_need"
+      },
+      "skos:notation": "keeping_organized",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Keeping organized"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/learner_need"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/learner_need#learning_english",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Still building English for schoolwork; records a B.C. ELL level."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/learner_need"
+      },
+      "skos:notation": "learning_english",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Learning English"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/learner_need"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/learner_need#predictability",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Worries about the unknown or about getting it wrong."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/learner_need"
+      },
+      "skos:notation": "predictability",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Predictability"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/learner_need"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/learner_need#processing_time",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Needs more time and fewer things at once."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/learner_need"
+      },
+      "skos:notation": "processing_time",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Processing time"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/learner_need"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/learner_need#reading_level",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Grade-level texts get in the way of the ideas."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/learner_need"
+      },
+      "skos:notation": "reading_level",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Reading level"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/learner_need"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/learner_need#ready_for_more",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Already secure in what this task asks."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/learner_need"
+      },
+      "skos:notation": "ready_for_more",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Ready for more"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/learner_need"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/learner_need#regulation",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Needs ways to reset when overwhelmed."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/learner_need"
+      },
+      "skos:notation": "regulation",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Regulation"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/learner_need"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/learner_need#sensory_physical",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Needs another way to see, hear or handle the materials."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/learner_need"
+      },
+      "skos:notation": "sensory_physical",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Seeing, hearing or moving"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/learner_need"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/learner_need#staying_focused",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Attention fades over long stretches."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/learner_need"
+      },
+      "skos:notation": "staying_focused",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Staying focused"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/learner_need"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/learner_need#unfinished_learning",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Something this task builds on is not secure yet."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/learner_need"
+      },
+      "skos:notation": "unfinished_learning",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Unfinished learning"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/learner_need"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/learner_need#working_with_others",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Group work needs structure."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/learner_need"
+      },
+      "skos:notation": "working_with_others",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Working with others"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/learner_need"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/learner_need#writing_access",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Getting ideas onto the page gets in the way."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/learner_need"
+      },
+      "skos:notation": "writing_access",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Writing access"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/learner_need"
       }
     },
     {
@@ -207815,6 +208304,529 @@
       },
       "skos:topConceptOf": {
         "@id": "https://w3id.org/quantified-education/egora/shown_by"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/support",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/quantified-education/egora"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A support in the Core, in a Guide section (version), or available on request (access)."
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "https://w3id.org/quantified-education/egora/support#step_by_step"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/support#checkpoints"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/support#success_checklist"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/support#plan_ahead"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/support#key_words"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/support#practice_round"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/support#set_roles"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/support#worked_example"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/support#sentence_starters"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/support#quick_review"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/support#simpler_text"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/support#fewer_items"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/support#extension"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/support#own_project"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/support#skip_mastered"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/support#read_aloud"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/support#captions_large_print"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/support#dictation"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/support#first_language_draft"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/support#bilingual_glossary"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/support#extra_time"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/support#planned_breaks"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/support#quiet_space"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Support"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/support#bilingual_glossary",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Glossary definitions in English and the learner's first language."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      },
+      "skos:notation": "bilingual_glossary",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Bilingual glossary"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/support#captions_large_print",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Captions and large print."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      },
+      "skos:notation": "captions_large_print",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Captions and large print"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/support#checkpoints",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Short goals with steps inside the task."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      },
+      "skos:notation": "checkpoints",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Checkpoints"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/support#dictation",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Dictation."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      },
+      "skos:notation": "dictation",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Dictation"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/support#extension",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Optional, unmarked questions and open prompts that transfer learning to a new situation."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      },
+      "skos:notation": "extension",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Extension"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/support#extra_time",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Extra time."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      },
+      "skos:notation": "extra_time",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Extra time"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/support#fewer_items",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Fewer items, same criteria."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      },
+      "skos:notation": "fewer_items",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Fewer items, same criteria"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/support#first_language_draft",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Draft in first language."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      },
+      "skos:notation": "first_language_draft",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Draft in first language"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/support#key_words",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Key words with visuals."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      },
+      "skos:notation": "key_words",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Key words with visuals"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/support#own_project",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Request the Independent proposal to design a project against the same criteria."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      },
+      "skos:notation": "own_project",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Own project"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/support#plan_ahead",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Plan shown ahead."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      },
+      "skos:notation": "plan_ahead",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Plan shown ahead"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/support#planned_breaks",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Planned breaks."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      },
+      "skos:notation": "planned_breaks",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Planned breaks"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/support#practice_round",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Practice round, not assessed."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      },
+      "skos:notation": "practice_round",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Practice round"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/support#quick_review",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Quick review first: the prerequisite, just in time."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      },
+      "skos:notation": "quick_review",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Quick review first"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/support#quiet_space",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Quiet space."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      },
+      "skos:notation": "quiet_space",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Quiet space"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/support#read_aloud",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Read aloud."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      },
+      "skos:notation": "read_aloud",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Read aloud"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/support#sentence_starters",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Sentence starters and organizers."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      },
+      "skos:notation": "sentence_starters",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Sentence starters and organizers"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/support#set_roles",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Set roles in groups."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      },
+      "skos:notation": "set_roles",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Set roles in groups"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/support#simpler_text",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Same ideas, simpler text."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      },
+      "skos:notation": "simpler_text",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Same ideas, simpler text"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/support#skip_mastered",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Skip what's mastered after a short check. Deferred for future planning."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      },
+      "skos:notation": "skip_mastered",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Skip what's mastered"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/support#step_by_step",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Step-by-step list."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      },
+      "skos:notation": "step_by_step",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Step-by-step list"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/support#success_checklist",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Success checklist."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      },
+      "skos:notation": "success_checklist",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Success checklist"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/support#worked_example",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "One example per activity in the Core, with more in the Guide."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
+      },
+      "skos:notation": "worked_example",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Worked example"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/support"
       }
     },
     {
