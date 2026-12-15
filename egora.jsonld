@@ -206131,6 +206131,89 @@
       }
     },
     {
+      "@id": "https://w3id.org/quantified-education/egora/evidence_kind",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/quantified-education/egora"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "How an activity asks a learner to show the work. No individual results are stored."
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "https://w3id.org/quantified-education/egora/evidence_kind#written"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/evidence_kind#observed"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/evidence_kind#product"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Planned evidence"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/evidence_kind#observed",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A teacher observes the work against the cited rubric rows."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/evidence_kind"
+      },
+      "skos:notation": "observed",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Observed"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/evidence_kind"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/evidence_kind#product",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Something made outside the packet."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/evidence_kind"
+      },
+      "skos:notation": "product",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Product"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/evidence_kind"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/evidence_kind#written",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A response in the Core packet."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/evidence_kind"
+      },
+      "skos:notation": "written",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Written"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/evidence_kind"
+      }
+    },
+    {
       "@id": "https://w3id.org/quantified-education/egora/framework_item_type",
       "@type": "skos:ConceptScheme",
       "rdfs:isDefinedBy": {
@@ -207496,6 +207579,177 @@
       },
       "skos:topConceptOf": {
         "@id": "https://w3id.org/quantified-education/egora/pacing"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/package_component",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/quantified-education/egora"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "The part of a module served by this material use. Role and audience still apply."
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "https://w3id.org/quantified-education/egora/package_component#core"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/package_component#guide"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/package_component#glossary"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/package_component#self_check"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/package_component#proposal"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/package_component#rubric"
+        },
+        {
+          "@id": "https://w3id.org/quantified-education/egora/package_component#teacher"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Module component"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/package_component#core",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "The common activity packet."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/package_component"
+      },
+      "skos:notation": "core",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Core"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/package_component"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/package_component#glossary",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Terms and definitions for the Guide."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/package_component"
+      },
+      "skos:notation": "glossary",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Glossary"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/package_component"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/package_component#guide",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Optional sections for fixed checkpoints."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/package_component"
+      },
+      "skos:notation": "guide",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Guide"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/package_component"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/package_component#proposal",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "An optional project proposal form."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/package_component"
+      },
+      "skos:notation": "proposal",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Independent proposal"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/package_component"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/package_component#rubric",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "The shared success criteria and descriptors."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/package_component"
+      },
+      "skos:notation": "rubric",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Module rubric"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/package_component"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/package_component#self_check",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A detachable learner answer sheet."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/package_component"
+      },
+      "skos:notation": "self_check",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Self-check answers"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/package_component"
+      }
+    },
+    {
+      "@id": "https://w3id.org/quantified-education/egora/package_component#teacher",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Teacher notes, secure texts and keys."
+      },
+      "skos:inScheme": {
+        "@id": "https://w3id.org/quantified-education/egora/package_component"
+      },
+      "skos:notation": "teacher",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Teacher pack"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://w3id.org/quantified-education/egora/package_component"
       }
     },
     {

@@ -125064,6 +125064,27 @@ egora:module a owl:Class ;
     skos:prefLabel "Expanding"@en ;
     skos:topConceptOf <https://w3id.org/quantified-education/egora/ell_level> .
 
+<https://w3id.org/quantified-education/egora/evidence_kind#observed> a skos:Concept ;
+    skos:definition "A teacher observes the work against the cited rubric rows."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/evidence_kind> ;
+    skos:notation "observed" ;
+    skos:prefLabel "Observed"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/evidence_kind> .
+
+<https://w3id.org/quantified-education/egora/evidence_kind#product> a skos:Concept ;
+    skos:definition "Something made outside the packet."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/evidence_kind> ;
+    skos:notation "product" ;
+    skos:prefLabel "Product"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/evidence_kind> .
+
+<https://w3id.org/quantified-education/egora/evidence_kind#written> a skos:Concept ;
+    skos:definition "A response in the Core packet."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/evidence_kind> ;
+    skos:notation "written" ;
+    skos:prefLabel "Written"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/evidence_kind> .
+
 <https://w3id.org/quantified-education/egora/grouping#individual> a skos:Concept ;
     skos:definition "Work independently."@en ;
     skos:inScheme <https://w3id.org/quantified-education/egora/grouping> ;
@@ -125416,6 +125437,55 @@ egora:module a owl:Class ;
     skos:notation "self_paced" ;
     skos:prefLabel "Self-paced"@en ;
     skos:topConceptOf <https://w3id.org/quantified-education/egora/pacing> .
+
+<https://w3id.org/quantified-education/egora/package_component#core> a skos:Concept ;
+    skos:definition "The common activity packet."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/package_component> ;
+    skos:notation "core" ;
+    skos:prefLabel "Core"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/package_component> .
+
+<https://w3id.org/quantified-education/egora/package_component#glossary> a skos:Concept ;
+    skos:definition "Terms and definitions for the Guide."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/package_component> ;
+    skos:notation "glossary" ;
+    skos:prefLabel "Glossary"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/package_component> .
+
+<https://w3id.org/quantified-education/egora/package_component#guide> a skos:Concept ;
+    skos:definition "Optional sections for fixed checkpoints."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/package_component> ;
+    skos:notation "guide" ;
+    skos:prefLabel "Guide"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/package_component> .
+
+<https://w3id.org/quantified-education/egora/package_component#proposal> a skos:Concept ;
+    skos:definition "An optional project proposal form."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/package_component> ;
+    skos:notation "proposal" ;
+    skos:prefLabel "Independent proposal"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/package_component> .
+
+<https://w3id.org/quantified-education/egora/package_component#rubric> a skos:Concept ;
+    skos:definition "The shared success criteria and descriptors."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/package_component> ;
+    skos:notation "rubric" ;
+    skos:prefLabel "Module rubric"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/package_component> .
+
+<https://w3id.org/quantified-education/egora/package_component#self_check> a skos:Concept ;
+    skos:definition "A detachable learner answer sheet."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/package_component> ;
+    skos:notation "self_check" ;
+    skos:prefLabel "Self-check answers"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/package_component> .
+
+<https://w3id.org/quantified-education/egora/package_component#teacher> a skos:Concept ;
+    skos:definition "Teacher notes, secure texts and keys."@en ;
+    skos:inScheme <https://w3id.org/quantified-education/egora/package_component> ;
+    skos:notation "teacher" ;
+    skos:prefLabel "Teacher pack"@en ;
+    skos:topConceptOf <https://w3id.org/quantified-education/egora/package_component> .
 
 <https://w3id.org/quantified-education/egora/prerequisite_kind#equipment> a skos:Concept ;
     owl:deprecated true ;
@@ -126179,6 +126249,14 @@ egora:activity a owl:Class ;
         <https://w3id.org/quantified-education/egora/audience#teacher> ;
     skos:prefLabel "Audience"@en .
 
+<https://w3id.org/quantified-education/egora/evidence_kind> a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
+    skos:definition "How an activity asks a learner to show the work. No individual results are stored."@en ;
+    skos:hasTopConcept <https://w3id.org/quantified-education/egora/evidence_kind#observed>,
+        <https://w3id.org/quantified-education/egora/evidence_kind#product>,
+        <https://w3id.org/quantified-education/egora/evidence_kind#written> ;
+    skos:prefLabel "Planned evidence"@en .
+
 <https://w3id.org/quantified-education/egora/module_policy> a skos:ConceptScheme ;
     rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
     skos:definition "How a release permits choices within the module."@en ;
@@ -126360,6 +126438,18 @@ egora:activity a owl:Class ;
         <https://w3id.org/quantified-education/egora/adaptation_area#structure>,
         <https://w3id.org/quantified-education/egora/adaptation_area#timing> ;
     skos:prefLabel "Adaptation area"@en .
+
+<https://w3id.org/quantified-education/egora/package_component> a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
+    skos:definition "The part of a module served by this material use. Role and audience still apply."@en ;
+    skos:hasTopConcept <https://w3id.org/quantified-education/egora/package_component#core>,
+        <https://w3id.org/quantified-education/egora/package_component#glossary>,
+        <https://w3id.org/quantified-education/egora/package_component#guide>,
+        <https://w3id.org/quantified-education/egora/package_component#proposal>,
+        <https://w3id.org/quantified-education/egora/package_component#rubric>,
+        <https://w3id.org/quantified-education/egora/package_component#self_check>,
+        <https://w3id.org/quantified-education/egora/package_component#teacher> ;
+    skos:prefLabel "Module component"@en .
 
 <https://w3id.org/quantified-education/egora/approach> a skos:ConceptScheme ;
     rdfs:isDefinedBy <https://w3id.org/quantified-education/egora> ;
